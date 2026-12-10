@@ -5,7 +5,7 @@
 // dinleyiciyle yakalar.
 
 import { formatTL, escapeHtml as e } from "./text.js";
-import { DISCOUNTS, MAX_QTY } from "./cart.js";
+import { DISCOUNTS, MAX_QTY, isKordaj } from "./cart.js";
 import { formatFetched } from "./catalog.js";
 
 function thumbHtml(item) {
@@ -29,17 +29,20 @@ export function productRowHtml(product, qty) {
 </li>`;
 }
 
+const lineText = (i) =>
+  i.qty > 1 ? `${formatTL(i.price)} × ${i.qty} = ${formatTL(i.price * i.qty)}` : formatTL(i.price);
+
 export function cartRowHtml(item) {
-  const line =
-    item.qty > 1
-      ? `${formatTL(item.price)} × ${item.qty} = ${formatTL(item.price * item.qty)}`
-      : formatTL(item.price);
   const id = e(item.id);
-  return `<li class="cart-item">
-  ${thumbHtml(item)}
+  const kordaj = isKordaj(item);
+  // Kordajın fotoğrafı yok; yerinde raket teli deseni (CSS) duruyor.
+  const thumb = kordaj ? `<span class="thumb strings" aria-hidden="true"></span>` : thumbHtml(item);
+  const note = kordaj && item.note ? `\n    <div class="note">${e(item.note)}</div>` : "";
+  return `<li class="cart-item${kordaj ? " kordaj" : ""}">
+  ${thumb}
   <div class="info">
-    <div class="name">${e(item.name)}</div>
-    <div class="line">${line}</div>
+    <div class="name">${e(item.name)}</div>${note}
+    <div class="line">${lineText(item)}</div>
   </div>
   <div class="qty">
     <button type="button" data-action="dec" data-id="${id}" aria-label="Azalt"${item.qty <= 1 ? " disabled" : ""}>−</button>
@@ -50,19 +53,27 @@ export function cartRowHtml(item) {
 </li>`;
 }
 
+const row = (label, amount, cls = "") =>
+  `<div class="row${cls ? ` ${cls}` : ""}"><span>${label}</span><span>${amount}</span></div>`;
+
 export function totalsHtml(t) {
+  const kordajTotal = t.kordajTotal ?? 0;
+  // İndirim yalnız ürünlere; sepette ürün yoksa seçenekler gizli.
+  const hasProducts = kordajTotal === 0 || t.productsSubtotal > 0;
   const chips = DISCOUNTS.map(
     (pct) =>
       `<button type="button" class="chip" data-action="discount" data-pct="${pct}" aria-pressed="${pct === t.discountPct}">${pct === 0 ? "Yok" : `%${pct}`}</button>`,
   ).join("");
-  const discountRow =
-    t.discountPct > 0
-      ? `<div class="row discount"><span>İndirim (%${t.discountPct})</span><span>−${formatTL(t.discountAmount)}</span></div>`
-      : "";
+  const parts = [];
+  if (kordajTotal === 0) parts.push(row("Ara toplam", formatTL(t.subtotal)));
+  else if (hasProducts) parts.push(row("Ürünler", formatTL(t.productsSubtotal)));
+  if (hasProducts) {
+    parts.push(`<div class="discounts" role="group" aria-label="İndirim"><span class="label">İndirim</span>${chips}</div>`);
+  }
+  if (t.discountPct > 0) parts.push(row(`İndirim (%${t.discountPct})`, `−${formatTL(t.discountAmount)}`, "discount"));
+  if (kordajTotal > 0) parts.push(row("Kordaj", formatTL(kordajTotal), "kordaj"));
   return `<div class="totals">
-  <div class="row"><span>Ara toplam</span><span>${formatTL(t.subtotal)}</span></div>
-  <div class="discounts" role="group" aria-label="İndirim"><span class="label">İndirim</span>${chips}</div>
-  ${discountRow}
+  ${parts.join("\n  ")}
   <div class="row grand"><span>Toplam</span><strong>${formatTL(t.total)}</strong></div>
 </div>`;
 }
@@ -84,23 +95,25 @@ export function saleRowHtml(sale) {
 }
 
 export function saleDetailHtml(sale) {
+  const label = (i) => (isKordaj(i) && i.note ? `${i.name} · ${i.note}` : i.name);
   const items = sale.items
-    .map(
-      (i) =>
-        `<li><span class="name">${e(i.name)}</span><span>${
-          i.qty > 1 ? `${formatTL(i.price)} × ${i.qty} = ${formatTL(i.price * i.qty)}` : formatTL(i.price)
-        }</span></li>`,
-    )
+    .map((i) => `<li><span class="name">${e(label(i))}</span><span>${lineText(i)}</span></li>`)
     .join("");
-  const discount =
-    sale.discountPct > 0
-      ? `<div class="row"><span>İndirim (%${sale.discountPct})</span><span>−${formatTL(sale.discountAmount)}</span></div>`
-      : "";
+  // Kordajlı satışta indirim yalnız ürünlere uygulanmıştı; ayrı gösterilir.
+  const kordajTotal = sale.kordajTotal ?? 0;
+  const products = sale.subtotal - kordajTotal;
+  const head =
+    kordajTotal > 0
+      ? (products > 0 ? row("Ürünler", formatTL(products)) : "")
+      : row("Ara toplam", formatTL(sale.subtotal));
+  const discount = sale.discountPct > 0 ? row(`İndirim (%${sale.discountPct})`, `−${formatTL(sale.discountAmount)}`) : "";
+  const kordaj = kordajTotal > 0 ? row("Kordaj", formatTL(kordajTotal)) : "";
   return `<div class="sale-detail">
   <h2>${formatFetched(sale.at)} satışı</h2>
   <ul class="sale-items">${items}</ul>
-  <div class="row"><span>Ara toplam</span><span>${formatTL(sale.subtotal)}</span></div>
+  ${head}
   ${discount}
+  ${kordaj}
   <div class="row grand"><span>Toplam</span><strong>${formatTL(sale.total)}</strong></div>
   <button type="button" class="danger" data-action="delete-sale" data-id="${e(sale.id)}">Satışı sil</button>
 </div>`;

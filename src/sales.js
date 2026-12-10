@@ -1,18 +1,24 @@
 // Saf satış ve ciro mantığı. Satışlar en yeni başta tutulur.
 
-import { cartTotals } from "./cart.js";
+import { cartTotals, isKordaj } from "./cart.js";
+
+// Yalnız ayrıntı ekranının gösterdikleri. Fotoğraf adresleri saklanırsa
+// binlerce satışta localStorage kotası doluyor.
+const saleItem = (i) =>
+  isKordaj(i)
+    ? { id: i.id, kind: i.kind, name: i.name, note: i.note, price: i.price, qty: i.qty }
+    : { id: i.id, name: i.name, price: i.price, qty: i.qty };
 
 export function makeSale(cart, now, id) {
   if (cart.items.length === 0) throw new Error("Sepet boş");
-  const { count, subtotal, discountPct, discountAmount, total } = cartTotals(cart);
+  const { count, subtotal, kordajTotal, discountPct, discountAmount, total } = cartTotals(cart);
   return {
     id,
     at: now.toISOString(),
-    // Yalnız ayrıntı ekranının gösterdikleri. Fotoğraf adresleri saklanırsa
-    // binlerce satışta localStorage kotası doluyor.
-    items: cart.items.map(({ id, name, price, qty }) => ({ id, name, price, qty })),
+    items: cart.items.map(saleItem),
     count,
     subtotal,
+    kordajTotal,
     discountPct,
     discountAmount,
     total,

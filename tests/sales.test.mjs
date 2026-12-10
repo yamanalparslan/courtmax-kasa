@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { emptyCart, addProduct, setDiscount } from "../src/cart.js";
+import { emptyCart, addProduct, setDiscount, addKordaj } from "../src/cart.js";
 import { makeSale, emptySales, addSale, removeSale, summarize } from "../src/sales.js";
 
 const P = (id, price) => ({ id, name: id, brand: "B", price, image: "i", thumb: "t", categories: [] });
@@ -34,4 +34,15 @@ test("bugün / bu ay / toplam yerel saatle; gece yarısı ve ay sınırı", () =
   });
   assert.equal(st.sales[0].id, "bugun");
   assert.equal(removeSale(st, "dun").sales.length, 2);
+});
+
+test("kordaj satış kaydında notuyla; kordajTotal alanı", () => {
+  const c = addKordaj(addProduct(emptyCart(), P("/a", 1000)), { price: 450, note: "RPM" }, "k1");
+  const s = makeSale(setDiscount(c, 10), new Date(2026, 11, 10, 15, 0), "s1");
+  assert.deepEqual(s.items[0], { id: "/a", name: "/a", price: 1000, qty: 1 });
+  assert.deepEqual(s.items[1], { id: "k1", kind: "kordaj", name: "Kordaj", note: "RPM", price: 450, qty: 1 });
+  assert.equal(s.kordajTotal, 450);
+  assert.equal(s.subtotal, 1450);
+  assert.equal(s.discountAmount, 100);
+  assert.equal(s.total, 1350);
 });
