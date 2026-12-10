@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Kuşbakışı kort ve top. Kort köşeleri merkezden 200 px içinde: maskable güvenli alanında. -->
+  <rect width="512" height="512" fill="#0f3a2c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="square">
+    <rect x="136" y="96" width="240" height="320"/>
+    <line x1="136" y1="176" x2="376" y2="176"/>
+    <line x1="136" y1="336" x2="376" y2="336"/>
+    <line x1="256" y1="176" x2="256" y2="336"/>
+  </g>
+  <line x1="112" y1="256" x2="400" y2="256" stroke="#ffffff" stroke-width="8" stroke-dasharray="4 10"/>
+  <circle cx="318" cy="214" r="34" fill="#ddf23a"/>
+</svg>

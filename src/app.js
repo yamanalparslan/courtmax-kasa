@@ -315,3 +315,9 @@ document.addEventListener("visibilitychange", () => {
 
 renderAll();
 refreshCatalog();
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {
+    // Service worker yoksa uygulama yine çalışır; yalnız çevrimdışı açılmaz.
+  });
+}
