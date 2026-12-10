@@ -30,3 +30,12 @@ const HTML_ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'
 export function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => HTML_ESCAPES[c]);
 }
+
+/**
+ * Çalışanın yazdığı ücreti tam liraya çevirir: "450", "1.200", " 1200 ₺ ".
+ * Kuruş (virgül) ya da başka karakter içeren yazım tam lira değildir: NaN.
+ */
+export function parseLira(text) {
+  const digits = String(text ?? "").replace(/[\s₺.]/g, "");
+  return /^\d+$/.test(digits) ? Number(digits) : NaN;
+}

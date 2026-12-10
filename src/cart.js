@@ -2,9 +2,15 @@
 //
 // Kalemde ürünün eklendiği andaki ad, fiyat ve fotoğraf kopya olarak durur:
 // gün içinde fiyat güncellenirse açık sepetteki fiyat değişmez.
+//
+// Kordaj, `kind: "kordaj"` olan bir satır; ücretini çalışan yazar. İndirim
+// yalnız ürünlere uygulanır, kordaj her zaman tam fiyat. `kind` alanı
+// olmayan satır üründür (önceki sürümün kayıtları da böyle).
 
 export const DISCOUNTS = [0, 3, 5, 7, 10];
 export const MAX_QTY = 99;
+export const KORDAJ_MAX_PRICE = 99999;
+export const KORDAJ_NOTE_MAX = 60;
 
 const clampQty = (n) => Math.min(MAX_QTY, Math.max(1, Math.trunc(Number(n) || 0)));
 
@@ -21,6 +27,17 @@ export function addProduct(cart, product) {
   }
   const { id, name, brand, price, image, thumb } = product;
   return { ...cart, items: [...cart.items, { id, name, brand, price, image, thumb, qty: 1 }] };
+}
+
+export const isKordaj = (item) => item.kind === "kordaj";
+
+/** Her çağrı yeni bir kordaj satırı açar. Ücret tam lira, 1..KORDAJ_MAX_PRICE. */
+export function addKordaj(cart, { price, note }, id) {
+  if (!Number.isInteger(price) || price < 1 || price > KORDAJ_MAX_PRICE) {
+    throw new RangeError(`Geçersiz kordaj ücreti: ${price}`);
+  }
+  const clean = String(note ?? "").trim().slice(0, KORDAJ_NOTE_MAX);
+  return { ...cart, items: [...cart.items, { id, kind: "kordaj", name: "Kordaj", note: clean, price, qty: 1 }] };
 }
 
 export function setQty(cart, id, qty) {
@@ -42,8 +59,20 @@ export function qtyOf(cart, id) {
 }
 
 export function cartTotals(cart) {
+  const sum = (items) => items.reduce((t, i) => t + i.price * i.qty, 0);
   const count = cart.items.reduce((n, i) => n + i.qty, 0);
-  const subtotal = cart.items.reduce((sum, i) => sum + i.price * i.qty, 0);
-  const discountAmount = Math.round((subtotal * cart.discountPct) / 100);
-  return { count, subtotal, discountPct: cart.discountPct, discountAmount, total: subtotal - discountAmount };
+  const productsSubtotal = sum(cart.items.filter((i) => !isKordaj(i)));
+  const kordajTotal = sum(cart.items.filter(isKordaj));
+  // Ürün yoksa seçili indirim hiçbir şeye uygulanmaz; satışa 0 olarak geçer.
+  const discountPct = productsSubtotal > 0 ? cart.discountPct : 0;
+  const discountAmount = Math.round((productsSubtotal * discountPct) / 100);
+  return {
+    count,
+    productsSubtotal,
+    kordajTotal,
+    subtotal: productsSubtotal + kordajTotal,
+    discountPct,
+    discountAmount,
+    total: productsSubtotal - discountAmount + kordajTotal,
+  };
 }
