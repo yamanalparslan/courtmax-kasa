@@ -331,7 +331,7 @@ test("/padel karışık sayfası raket, top ve aksesuara ayrılır", () => {
     "Wilson 3lü Padel Topu", "Babolat Court 3lü Padel Top", "Babolat Ace Padel 3lü Padel Top",
     "Wilson Premier Padel 3lü Padel Top", "Head Padel ProS+ 3lü Padel Top",
   ]);
-  assert.equal(inCat(cat, "padel-aksesuar").length, 10);
+  assert.equal(inCat(cat, "padel-aksesuar").length, 12);
   assert.equal(cat.fetchedAt, "2026-12-10T04:30:00Z");
   assert.deepEqual(cat.categories, CATEGORIES);
 });
