@@ -106,7 +106,7 @@ courtmax-kasa/
 
 ---
 
-### Görev 1: Proje iskeleti ve metin yardımcıları
+### Task 1: Proje iskeleti ve metin yardımcıları
 
 **Dosyalar:**
 - Oluştur: `package.json`, `.gitignore`, `src/text.js`
@@ -165,7 +165,7 @@ test("escapeHtml", () => {
 
 ---
 
-### Görev 2: Liste sayfası kart ayrıştırıcı
+### Task 2: Liste sayfası kart ayrıştırıcı
 
 **Dosyalar:**
 - Oluştur: `scripts/lib/parse.mjs`
@@ -269,7 +269,7 @@ test("tükenmiş kart ve fiyatsız kart atlanır, sayılır", () => {
 
 ---
 
-### Görev 3: Kategori kuralları, birleştirme ve güvenlik kapısı
+### Task 3: Kategori kuralları, birleştirme ve güvenlik kapısı
 
 **Dosyalar:**
 - Oluştur: `scripts/lib/catalog.mjs`
@@ -369,7 +369,7 @@ test("güvenlik kapısı", () => {
 
 ---
 
-### Görev 4: Kazıyıcı CLI ve GitHub Actions iş akışları
+### Task 4: Kazıyıcı CLI ve GitHub Actions iş akışları
 
 **Dosyalar:**
 - Oluştur: `scripts/scrape.mjs`, `.github/workflows/scrape.yml`,
@@ -456,7 +456,7 @@ Beklenen: iki dosya için `ok`. (Gerçek koşu Görev 11'de.)
 
 ---
 
-### Görev 5: Sepet mantığı
+### Task 5: Sepet mantığı
 
 **Dosyalar:**
 - Oluştur: `src/cart.js`
@@ -526,7 +526,7 @@ test("geçersiz indirim reddedilir, girdi değişmez", () => {
 
 ---
 
-### Görev 6: Satış, ciro ve cihazda saklama
+### Task 6: Satış, ciro ve cihazda saklama
 
 **Dosyalar:**
 - Oluştur: `src/sales.js`, `src/storage.js`
@@ -626,7 +626,7 @@ test("kota hatası false döner", () => {
 
 ---
 
-### Görev 7: İstemci katalog modülü
+### Task 7: İstemci katalog modülü
 
 **Dosyalar:**
 - Oluştur: `src/catalog.js`
@@ -697,7 +697,7 @@ test("loadCatalog hata durumlarında ok:false döner", async () => {
 
 ---
 
-### Görev 8: Görünüm üreticileri
+### Task 8: Görünüm üreticileri
 
 **Dosyalar:**
 - Oluştur: `src/views.js`
@@ -779,7 +779,7 @@ test("satış satırı metni", () => {
 
 ---
 
-### Görev 9: Uygulama kabuğu ve etkileşim
+### Task 9: Uygulama kabuğu ve etkileşim
 
 **Dosyalar:**
 - Oluştur: `index.html`, `app.css`, `src/app.js`
@@ -853,7 +853,7 @@ Senaryo ve beklenen:
 
 ---
 
-### Görev 10: PWA — manifest, ikonlar, service worker
+### Task 10: PWA — manifest, ikonlar, service worker
 
 **Dosyalar:**
 - Oluştur: `manifest.webmanifest`, `sw.js`, `icons/icon.svg`,
@@ -904,7 +904,7 @@ DevTools Application → Manifest'te hata yok).
 
 ---
 
-### Görev 11: Yayın (kullanıcı onayıyla)
+### Task 11: Yayın (kullanıcı onayıyla)
 
 **Dosyalar:**
 - Oluştur: `README.md` (Türkçe: adres, iPhone ve Android'de ana ekrana
