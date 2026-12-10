@@ -14,6 +14,11 @@ test("satış sepetin kopyasını ve tutarlarını tutar", () => {
   assert.notEqual(s.items, cart.items);
 });
 
+test("satış kalemi yalın: fotoğraf adresi yok (cihaz hafızası dolmasın)", () => {
+  const s = makeSale(cart, new Date(2026, 11, 10, 15, 42), "s1");
+  assert.deepEqual(s.items, [{ id: "/a", name: "/a", price: 1000, qty: 2 }]);
+});
+
 test("boş sepet satılamaz (çift dokunma koruması)", () => {
   assert.throws(() => makeSale(emptyCart(), new Date(), "x"), /Sepet boş/);
 });

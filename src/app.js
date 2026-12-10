@@ -41,13 +41,25 @@ function persistSales() {
   if (!saveSales(localStorage, state.sales)) toast("Kaydedilemedi");
 }
 
+// Pencere kapanınca ekran değişiyor; çift dokunmanın ikincisi alttaki yeni
+// düğmeye (örneğin ürünün `+`'sına) düşmesin diye kısa süre dokunuş yok sayılır.
+const GHOST_TAP_MS = 400;
+let ignoreClicksUntil = 0;
+
 /** Onay penceresi. `true` yalnız onay düğmesiyle. */
 function confirmAction(text, okLabel) {
   const dialog = $("confirm");
   $("confirm-text").textContent = text;
   $("confirm-ok").textContent = okLabel;
   return new Promise((resolve) => {
-    dialog.addEventListener("close", () => resolve(dialog.returnValue === "ok"), { once: true });
+    dialog.addEventListener(
+      "close",
+      () => {
+        ignoreClicksUntil = performance.now() + GHOST_TAP_MS;
+        resolve(dialog.returnValue === "ok");
+      },
+      { once: true },
+    );
     dialog.returnValue = "";
     dialog.showModal();
   });
@@ -182,8 +194,13 @@ async function sell() {
     const ok = await confirmAction(`${formatTL(total)} satış kaydedilsin mi?`, "Satışı kaydet");
     // Çift dokunma: onay gelene kadar sepet boşalmış olabilir.
     if (!ok || state.cart.items.length === 0) return;
-    state.sales = addSale(state.sales, makeSale(state.cart, new Date(), crypto.randomUUID()));
-    persistSales();
+    const sales = addSale(state.sales, makeSale(state.cart, new Date(), crypto.randomUUID()));
+    // Kayıt yazılamadıysa satış yapılmamış sayılır: sepet olduğu gibi kalır.
+    if (!saveSales(localStorage, sales)) {
+      toast("Satış kaydedilemedi. Sepet duruyor, tekrar deneyin.");
+      return;
+    }
+    state.sales = sales;
     setCart(emptyCart());
     renderCart();
     renderProducts();
@@ -262,7 +279,7 @@ const actions = {
 
 document.addEventListener("click", (event) => {
   const btn = event.target.closest("[data-action]");
-  if (!btn || btn.disabled) return;
+  if (!btn || btn.disabled || performance.now() < ignoreClicksUntil) return;
   actions[btn.dataset.action]?.(btn);
 });
 

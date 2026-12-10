@@ -7,10 +7,15 @@
 //   crossorigin="anonymous" ile istendiği için yanıt opak değil; opak
 //   yanıtlar tarayıcı kotasında çok büyük sayılıyor.
 
-const SHELL = "kasa-shell-v1";
+// Uygulama kodu değişen her yayında sürümü artırın: yeni service worker
+// dosyaların hepsini birden alır, eski ve yeni modüller karışmaz.
+const SHELL = "kasa-shell-v2";
 const DATA = "kasa-data";
 const IMG = "kasa-img";
 const IMG_LIMIT = 400;
+const PRODUCTS = "data/products.json";
+// İnternet "bağlı ama gitmiyor"sa beklemeden önbellekteki listeyi göster.
+const NETWORK_WAIT_MS = 3000;
 
 const SHELL_FILES = [
   "./",
@@ -30,11 +35,17 @@ const SHELL_FILES = [
 ];
 
 self.addEventListener("install", (event) => {
+  // Ürün listesi de kurulumda alınır: ilk açılıştaki istek service worker
+  // devreye girmeden yapılıyor ve önbelleğe girmiyor. Bu olmadan bir kez
+  // açılmış uygulama internetsiz açılışta boş liste gösteriyordu.
+  const data = caches
+    .open(DATA)
+    .then((cache) => cache.add(new Request(PRODUCTS, { cache: "no-cache" })))
+    .catch(() => {});
   event.waitUntil(
-    caches
-      .open(SHELL)
-      .then((cache) => cache.addAll(SHELL_FILES))
-      .then(() => self.skipWaiting()),
+    Promise.all([caches.open(SHELL).then((cache) => cache.addAll(SHELL_FILES)), data]).then(() =>
+      self.skipWaiting(),
+    ),
   );
 });
 
@@ -48,16 +59,25 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-async function networkFirst(request) {
+/**
+ * Önce ağ; ağ hata verirse ya da NETWORK_WAIT_MS içinde yanıt gelmezse
+ * önbellekteki liste. Geç gelen ağ yanıtı yine önbelleğe yazılır.
+ */
+async function networkFirst(event) {
+  const { request } = event;
   const cache = await caches.open(DATA);
-  try {
-    const response = await fetch(request);
+  const network = fetch(request).then(async (response) => {
     if (response.ok) await cache.put(request, response.clone());
     return response;
-  } catch {
-    const cached = await cache.match(request, { ignoreSearch: true });
-    return cached ?? new Response("", { status: 503, statusText: "Çevrimdışı" });
+  });
+  event.waitUntil(network.catch(() => {}));
+
+  const cached = await cache.match(request, { ignoreSearch: true });
+  if (!cached) {
+    return network.catch(() => new Response("", { status: 503, statusText: "Çevrimdışı" }));
   }
+  const slow = new Promise((resolve) => setTimeout(() => resolve(cached), NETWORK_WAIT_MS));
+  return Promise.race([network.catch(() => cached), slow]);
 }
 
 async function trimImages(cache) {
@@ -100,7 +120,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
 
   if (url.origin === self.location.origin && url.pathname.endsWith("/data/products.json")) {
-    event.respondWith(networkFirst(request));
+    event.respondWith(networkFirst(event));
   } else if (url.hostname === "static.ticimax.cloud") {
     event.respondWith(cacheFirst(request));
   } else if (url.origin === self.location.origin) {

@@ -8,7 +8,9 @@ export function makeSale(cart, now, id) {
   return {
     id,
     at: now.toISOString(),
-    items: cart.items.map((i) => ({ ...i })),
+    // Yalnız ayrıntı ekranının gösterdikleri. Fotoğraf adresleri saklanırsa
+    // binlerce satışta localStorage kotası doluyor.
+    items: cart.items.map(({ id, name, price, qty }) => ({ id, name, price, qty })),
     count,
     subtotal,
     discountPct,
