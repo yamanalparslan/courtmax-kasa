@@ -12,6 +12,8 @@ test("isBallName", () => {
   assert.ok(isBallName("Wilson 3lü Padel Topu"));
   assert.ok(!isBallName("Babolat Cover Siyah Padel Raket Kılıfı"));
   assert.ok(!isBallName("Laptop Çantası"));
+  // Top atma makinesi top değil, aksesuar (canlı veride Padel Top'a düşüyordu).
+  assert.ok(!isBallName("Staneg Go Tenis ve Padel Top Atma Makinesi Kırmızı"));
 });
 
 test("/padel karışık sayfası raket, top ve aksesuara ayrılır", () => {

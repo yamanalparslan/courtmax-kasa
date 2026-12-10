@@ -33,9 +33,13 @@ const DIRECT = {
   "/tenis-aksesuarlari": "tenis-aksesuar",
 };
 
-/** "3lü Padel Top", "Padel Topu", "Topları" → true; "Laptop", "Raket Kılıfı" → false. */
+/**
+ * "3lü Padel Top", "Padel Topu", "Topları" → true; "Laptop", "Raket Kılıfı"
+ * → false. Top atma makinesi adında "Top" geçse de top değil, aksesuar.
+ */
 export function isBallName(name) {
-  return /\btop(u|lari)?\b/.test(normalizeTr(name));
+  const n = normalizeTr(name);
+  return /\btop(u|lari)?\b/.test(n) && !/\bmakine/.test(n);
 }
 
 export function buildCatalog(pages, fetchedAt) {

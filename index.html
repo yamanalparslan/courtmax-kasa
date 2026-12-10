@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CourtMax Kasa</title>
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>CourtMax Kasa</h1>
+    <span id="fetched" class="fetched" aria-live="polite"></span>
+  </header>
+
+  <main>
+    <section id="urunler" class="view" aria-label="Ürünler">
+      <div class="finder">
+        <input id="search" type="search" placeholder="Ürün veya marka ara" autocomplete="off" enterkeyhint="search" aria-label="Ürün veya marka ara">
+        <nav id="categories" class="categories" aria-label="Kategoriler"></nav>
+      </div>
+      <ul id="product-list" class="list"></ul>
+      <p id="product-empty" class="empty" hidden></p>
+    </section>
+
+    <section id="sepet" class="view" aria-label="Sepet" hidden>
+      <h2 class="view-title">Sepet</h2>
+      <ul id="cart-list" class="list"></ul>
+      <div id="cart-empty" class="empty" hidden>
+        <p>Sepet boş.</p>
+        <button type="button" class="ghost" data-action="tab" data-view="urunler">Ürünlere dön</button>
+      </div>
+      <div id="cart-totals"></div>
+      <div class="cart-actions">
+        <button type="button" id="sold" class="primary" data-action="sold">Satıldı</button>
+        <button type="button" id="clear" class="ghost" data-action="clear">Sepeti boşalt</button>
+      </div>
+    </section>
+
+    <section id="ciro" class="view" aria-label="Ciro" hidden>
+      <h2 class="view-title">Ciro</h2>
+      <div id="sales-summary"></div>
+      <ul id="sales-list" class="list sales"></ul>
+      <p id="sales-empty" class="empty" hidden>Henüz satış yok.</p>
+    </section>
+  </main>
+
+  <button type="button" id="cart-bar" class="cart-bar" data-action="tab" data-view="sepet" hidden></button>
+
+  <nav class="tabbar" aria-label="Ekranlar">
+    <button type="button" data-action="tab" data-view="urunler" aria-current="page">Ürünler</button>
+    <button type="button" data-action="tab" data-view="sepet">Sepet <span id="cart-count" class="count" hidden></span></button>
+    <button type="button" data-action="tab" data-view="ciro">Ciro</button>
+  </nav>
+
+  <dialog id="confirm" class="sheet">
+    <form method="dialog">
+      <p id="confirm-text"></p>
+      <div class="sheet-actions">
+        <button value="cancel" class="ghost">Vazgeç</button>
+        <button value="ok" id="confirm-ok" class="primary">Evet</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="detail" class="sheet">
+    <div id="detail-body"></div>
+    <form method="dialog"><button class="ghost close">Kapat</button></form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

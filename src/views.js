@@ -63,7 +63,7 @@ export function totalsHtml(t) {
   <div class="row"><span>Ara toplam</span><span>${formatTL(t.subtotal)}</span></div>
   <div class="discounts" role="group" aria-label="İndirim"><span class="label">İndirim</span>${chips}</div>
   ${discountRow}
-  <div class="row grand"><span>TOPLAM</span><strong>${formatTL(t.total)}</strong></div>
+  <div class="row grand"><span>Toplam</span><strong>${formatTL(t.total)}</strong></div>
 </div>`;
 }
 
@@ -101,7 +101,7 @@ export function saleDetailHtml(sale) {
   <ul class="sale-items">${items}</ul>
   <div class="row"><span>Ara toplam</span><span>${formatTL(sale.subtotal)}</span></div>
   ${discount}
-  <div class="row grand"><span>TOPLAM</span><strong>${formatTL(sale.total)}</strong></div>
+  <div class="row grand"><span>Toplam</span><strong>${formatTL(sale.total)}</strong></div>
   <button type="button" class="danger" data-action="delete-sale" data-id="${e(sale.id)}">Satışı sil</button>
 </div>`;
 }

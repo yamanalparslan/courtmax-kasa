@@ -1,0 +1,450 @@
+/*
+ * CourtMax Kasa — görsel yön
+ *
+ * Konu: tenis/padel mağazasında tezgâh arkası araç. Tek elle, hızlı,
+ * mağaza ışığında okunur olmalı.
+ *
+ * Fikir: liste kort zemini gibi sakin; ürünler kart kutuları değil, kort
+ * çizgisi gibi ince ayraçlarla ayrılıyor. Kategori sekmesi altında kalın kort
+ * çizgisi. Tek gürültülü öğe toplam tutar: koyu kort yeşili üstünde top
+ * sarısı rakamlarla skor tabelası (sepet çubuğu ve sepetteki Toplam).
+ *
+ * Yazı: sistem fontu (iPhone'da SF Pro). Çevrimdışı ve anında; tutarlarda
+ * tabular rakamlar alt alta hizalanır.
+ */
+
+:root {
+  --court: #17513d;      /* ana: düğmeler, seçili sekme çizgisi */
+  --court-deep: #0f3a2c; /* skor tabelası zemini */
+  --ink: #0f2e23;        /* yazı */
+  --muted: #5b6e66;
+  --line: #d9e2dc;       /* kort çizgisi gibi ince ayraç */
+  --ground: #f3f6f2;     /* zemin */
+  --paper: #ffffff;
+  --ball: #ddf23a;       /* top sarısı: yalnız skor rakamları */
+  --warn: #b85c00;
+  --danger: #b3261e;
+
+  --tap: 48px;
+  --pad: 16px;
+  --tabbar-h: 60px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.35;
+  color: var(--ink);
+  background: var(--ground);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 72px);
+}
+
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; opacity: 0.4; }
+:focus-visible { outline: 3px solid var(--court); outline-offset: 2px; }
+
+[hidden] { display: none !important; }
+
+/* ── Üst başlık ─────────────────────────────────────────────────────────── */
+
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: calc(env(safe-area-inset-top, 0px) + 12px) var(--pad) 8px;
+  background: var(--paper);
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.fetched {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.fetched.stale { color: var(--warn); font-weight: 700; }
+
+/* ── Arama ve kategoriler ───────────────────────────────────────────────── */
+
+.finder {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+#search {
+  display: block;
+  width: calc(100% - 2 * var(--pad));
+  margin: 0 var(--pad) 4px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ground);
+  font-size: 1rem; /* iOS 16 px altında yakınlaştırır */
+}
+
+.categories {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 calc(var(--pad) - 10px);
+}
+.categories::-webkit-scrollbar { display: none; }
+
+.categories button {
+  flex: none;
+  min-height: var(--tap);
+  padding: 0 10px;
+  border: 0;
+  border-bottom: 4px solid transparent;
+  background: none;
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.categories button[aria-current] {
+  color: var(--ink);
+  border-bottom-color: var(--court);
+}
+
+/* ── Listeler ───────────────────────────────────────────────────────────── */
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+}
+
+.product, .cart-item {
+  display: grid;
+  align-items: center;
+  gap: 12px;
+  padding: 10px var(--pad);
+  border-bottom: 1px solid var(--line);
+}
+.product { grid-template-columns: 64px 1fr auto; }
+
+/* Sepet satırı: adet kutusu fiyatın altında; tutar satırı tek satırda kalır. */
+.cart-item {
+  grid-template-columns: 64px 1fr auto;
+  grid-template-areas:
+    "img info rm"
+    "img qty  rm";
+  row-gap: 8px;
+}
+.cart-item .thumb { grid-area: img; align-self: start; }
+.cart-item .info { grid-area: info; }
+.cart-item .qty { grid-area: qty; justify-self: start; }
+.cart-item .remove { grid-area: rm; align-self: start; }
+.cart-item .line { white-space: nowrap; }
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: var(--paper);
+  border-radius: 6px;
+}
+.thumb.broken { background: var(--line); }
+
+.info { min-width: 0; }
+.name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.brand, .line {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.buy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.price {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.badge {
+  font-weight: 700;
+  color: var(--court);
+  font-variant-numeric: tabular-nums;
+}
+
+.add {
+  width: var(--tap);
+  height: var(--tap);
+  border: 0;
+  border-radius: 50%;
+  background: var(--court);
+  color: var(--paper);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.add.added { animation: pop 300ms ease-out; }
+@keyframes pop {
+  40% { transform: scale(1.18); background: var(--court-deep); }
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.qty button {
+  width: 40px;
+  height: 44px;
+  border: 0;
+  background: none;
+  font-size: 1.25rem;
+}
+.qty .n {
+  min-width: 2ch;
+  text-align: center;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.remove {
+  width: 40px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.empty {
+  margin: 0;
+  padding: 32px var(--pad);
+  text-align: center;
+  color: var(--muted);
+}
+.empty p { margin: 0 0 12px; }
+
+.view-title {
+  margin: 0;
+  padding: 16px var(--pad) 8px;
+  font-size: 1.375rem;
+  font-weight: 800;
+}
+
+/* ── Toplamlar ve skor tabelası ─────────────────────────────────────────── */
+
+.totals, .summary, .sale-detail { padding: 12px var(--pad); }
+
+.row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.discounts {
+  display: grid;
+  grid-template-columns: auto repeat(5, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+}
+.discounts .label { margin-right: 6px; color: var(--muted); font-size: 0.875rem; }
+
+.chip {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  font-weight: 700;
+}
+.chip[aria-pressed="true"] {
+  border-color: var(--court);
+  background: var(--court);
+  color: var(--paper);
+}
+
+.discount span:last-child { color: var(--court); font-weight: 700; }
+
+.grand {
+  margin-top: 8px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--court-deep);
+  color: var(--paper);
+  align-items: center;
+}
+.grand span { font-weight: 600; }
+.grand strong, .score {
+  color: var(--ball);
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cart-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 4px var(--pad) 16px;
+}
+.cart-actions .ghost { white-space: nowrap; }
+
+.primary, .ghost, .danger {
+  min-height: 52px;
+  padding: 0 16px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.primary { border: 0; background: var(--court); color: var(--paper); font-size: 1.0625rem; }
+.ghost { border: 1px solid var(--line); background: var(--paper); }
+.danger { width: 100%; margin-top: 16px; border: 1px solid var(--danger); background: var(--paper); color: var(--danger); }
+
+/* ── Ciro ───────────────────────────────────────────────────────────────── */
+
+.summary {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.summary .row span:nth-child(2) { margin-left: auto; color: var(--muted); }
+.summary .row strong { min-width: 9ch; text-align: right; }
+
+.sales .sale {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 12px var(--pad);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.sales .sale::after { content: "›"; float: right; color: var(--muted); font-size: 1.25rem; line-height: 1; }
+
+.sale-items { list-style: none; margin: 0 0 8px; padding: 0; }
+.sale-items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.sale-detail h2 { margin: 0 0 8px; font-size: 1.125rem; }
+
+/* ── Sepet çubuğu ve sekme çubuğu ───────────────────────────────────────── */
+
+.cart-bar {
+  position: fixed;
+  left: 8px;
+  right: 8px;
+  bottom: calc(var(--tabbar-h) + var(--safe-b) + 8px);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 60px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--court-deep);
+  color: var(--paper);
+  font-weight: 600;
+}
+.cart-bar .score { font-size: 1.5rem; }
+
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: calc(var(--tabbar-h) + var(--safe-b));
+  padding-bottom: var(--safe-b);
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+.tabbar button {
+  border: 0;
+  border-top: 4px solid transparent;
+  background: none;
+  color: var(--muted);
+  font-weight: 700;
+}
+.tabbar button[aria-current] { color: var(--ink); border-top-color: var(--court); }
+
+.count {
+  display: inline-block;
+  min-width: 22px;
+  padding: 1px 6px;
+  border-radius: 11px;
+  background: var(--court);
+  color: var(--paper);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Pencereler ve bildirim ─────────────────────────────────────────────── */
+
+.sheet {
+  width: min(100% - 24px, 480px);
+  max-height: 85dvh;
+  padding: 20px;
+  border: 0;
+  border-radius: 16px;
+  color: var(--ink);
+}
+.sheet::backdrop { background: rgb(15 46 35 / 0.45); }
+.sheet p { margin: 0 0 16px; font-size: 1.0625rem; font-weight: 600; }
+.sheet-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sheet .close { width: 100%; margin-top: 8px; }
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--tabbar-h) + var(--safe-b) + 80px);
+  z-index: 4;
+  transform: translateX(-50%);
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add.added { animation: none; }
+}
