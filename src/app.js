@@ -1,8 +1,10 @@
 // Uygulama: durum, olaylar ve DOM. Hesap ve HTML üretimi saf modüllerde;
 // bu dosya yalnız onları birbirine ve ekrana bağlar.
 
-import { formatTL, escapeHtml } from "./text.js";
-import { emptyCart, addProduct, setQty, removeItem, setDiscount, qtyOf, cartTotals } from "./cart.js";
+import { formatTL, escapeHtml, parseLira } from "./text.js";
+import {
+  emptyCart, addProduct, addKordaj, setQty, removeItem, setDiscount, qtyOf, cartTotals, KORDAJ_MAX_PRICE,
+} from "./cart.js";
 import { makeSale, addSale, removeSale, summarize } from "./sales.js";
 import { loadCart, saveCart, loadSales, saveSales } from "./storage.js";
 import { loadCatalog, productsIn, searchProducts, isStale, formatFetched } from "./catalog.js";
@@ -11,6 +13,10 @@ import {
 } from "./views.js";
 
 const $ = (id) => document.getElementById(id);
+
+// Kategori sekmelerinin sonundaki sabit sekme: ürün listesi yerine kordaj
+// formu. Katalogdan gelmez; ürün listesi yüklenemese de görünür.
+const KORDAJ_TAB = "kordaj";
 
 const state = {
   catalog: null,
@@ -81,7 +87,7 @@ function renderHeader() {
 
 function renderCategories() {
   const nav = $("categories");
-  const cats = state.catalog?.categories ?? [];
+  const cats = [...(state.catalog?.categories ?? []), { id: KORDAJ_TAB, name: "Kordaj" }];
   nav.innerHTML = cats
     .map(
       (c) =>
@@ -103,6 +109,15 @@ function renderProducts() {
   renderCategories();
   const list = $("product-list");
   const empty = $("product-empty");
+
+  // Arama yazılıyken kordaj formu değil, arama sonuçları görünür.
+  const kordaj = state.category === KORDAJ_TAB && !state.query.trim();
+  $("kordaj-form").hidden = !kordaj;
+  list.hidden = kordaj;
+  if (kordaj) {
+    empty.hidden = true;
+    return;
+  }
 
   if (!state.catalog) {
     list.innerHTML = "";
@@ -283,6 +298,24 @@ document.addEventListener("click", (event) => {
   actions[btn.dataset.action]?.(btn);
 });
 
+$("kordaj-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (performance.now() < ignoreClicksUntil) return;
+  const price = parseLira($("kordaj-price").value);
+  const error = $("kordaj-error");
+  if (!(price >= 1 && price <= KORDAJ_MAX_PRICE)) {
+    error.textContent = `Ücreti tam lira yazın (1–${formatTL(KORDAJ_MAX_PRICE).replace(" ₺", "")}).`;
+    error.hidden = false;
+    $("kordaj-price").focus();
+    return;
+  }
+  setCart(addKordaj(state.cart, { price, note: $("kordaj-note").value }, `kordaj:${crypto.randomUUID()}`));
+  event.currentTarget.reset();
+  error.hidden = true;
+  document.activeElement?.blur(); // klavye kapansın, sepet çubuğu görünsün
+  toast("Kordaj sepete eklendi");
+});
+
 $("search").addEventListener("input", (event) => {
   state.query = event.target.value;
   renderProducts();
@@ -313,7 +346,7 @@ async function refreshCatalog() {
   if (result.ok) {
     state.catalog = result.catalog;
     state.catalogFailed = false;
-    if (!state.catalog.categories.some((c) => c.id === state.category)) {
+    if (state.category !== KORDAJ_TAB && !state.catalog.categories.some((c) => c.id === state.category)) {
       state.category = state.catalog.categories[0]?.id ?? state.category;
     }
   } else if (!state.catalog) {

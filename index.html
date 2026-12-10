@@ -29,6 +29,18 @@
       </div>
       <ul id="product-list" class="list"></ul>
       <p id="product-empty" class="empty" hidden></p>
+      <form id="kordaj-form" class="kordaj-form" novalidate hidden>
+        <label for="kordaj-price">Ücret</label>
+        <div class="money">
+          <input id="kordaj-price" name="price" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="next" placeholder="0" aria-describedby="kordaj-error">
+          <span aria-hidden="true">₺</span>
+        </div>
+        <label for="kordaj-note">Not <span class="optional">(isteğe bağlı)</span></label>
+        <input id="kordaj-note" name="note" type="text" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="İp ve gerginlik, ör. RPM Blast 24 kg">
+        <p id="kordaj-error" class="field-error" role="alert" hidden></p>
+        <button type="submit" class="primary">Sepete ekle</button>
+        <p class="hint">İndirim kordaja uygulanmaz.</p>
+      </form>
     </section>
 
     <section id="sepet" class="view" aria-label="Sepet" hidden>

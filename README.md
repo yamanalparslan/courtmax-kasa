@@ -24,6 +24,9 @@ son alınan fiyatlarla çalışır.
 
 - **Ürünler:** Kategoriye dokunun veya ürün adı ya da marka arayın. `+`
   ürünü sepete 1 adet ekler.
+- **Kordaj:** Ürünler'deki Kordaj sekmesinde ücreti (tam lira) ve isterseniz
+  ip/gerginlik notunu yazıp **Sepete ekle**'ye dokunun. İndirim kordaja
+  uygulanmaz.
 - **Sepet:** Adedi `−` / `+` ile değiştirin, `✕` ile ürünü çıkarın. İndirimi
   (%3, %5, %7, %10) seçin; toplam hemen güncellenir. Satış bitince
   **Satıldı**'ya dokunun.

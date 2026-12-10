@@ -167,6 +167,69 @@ button:disabled { cursor: default; opacity: 0.4; }
 }
 .thumb.broken { background: var(--line); }
 
+/* Kordaj satırı: fotoğraf yerine oval raket başı ve tel deseni. */
+.thumb.strings {
+  display: block;
+  width: 50px;
+  justify-self: center;
+  border: 3px solid var(--court-deep);
+  border-radius: 50%;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 6px, var(--court) 6px 7px),
+    repeating-linear-gradient(0deg, transparent 0 6px, var(--court) 6px 7px),
+    var(--ground);
+}
+.cart-item .note {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Kordaj formu ───────────────────────────────────────────────────────── */
+
+.kordaj-form {
+  display: grid;
+  gap: 8px;
+  padding: 20px var(--pad) 24px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.kordaj-form label { margin-top: 6px; font-size: 0.9375rem; font-weight: 600; }
+.kordaj-form .optional { font-weight: 400; color: var(--muted); }
+.kordaj-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ground);
+  font-size: 1rem; /* iOS 16 px altında yakınlaştırır */
+}
+.kordaj-form input:focus { outline: 2px solid var(--court); outline-offset: 1px; background: var(--paper); }
+.money { position: relative; }
+.money input {
+  height: 60px;
+  padding-right: 44px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.money span {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.field-error { margin: 0; font-size: 0.875rem; font-weight: 600; color: var(--danger); }
+.kordaj-form .primary { margin-top: 10px; }
+.kordaj-form .hint { margin: 0; font-size: 0.8125rem; text-align: center; color: var(--muted); }
+
 .info { min-width: 0; }
 .name {
   font-size: 0.9375rem;
