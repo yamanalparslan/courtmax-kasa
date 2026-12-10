@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { parseCards } from "../scripts/lib/parse.mjs";
-import { buildCatalog, checkGate, isBallName, CATEGORIES } from "../scripts/lib/catalog.mjs";
+import { buildCatalog, checkGate, isBallName, CATEGORIES, SOURCES } from "../scripts/lib/catalog.mjs";
 
 const fx = (n) => parseCards(readFileSync(new URL(`./fixtures/${n}`, import.meta.url), "utf8")).cards;
 const inCat = (cat, id) => cat.products.filter((p) => p.categories.includes(id));
@@ -39,9 +39,17 @@ test("iki sayfadaki aynı ürün tek kayıt, iki kategori", () => {
   assert.equal(cat.products[0].price, 700);
 });
 
+test("tenis ayakkabıları kendi kategorisinde", () => {
+  assert.deepEqual(CATEGORIES.at(-1), { id: "tenis-ayakkabi", name: "Tenis Ayakkabı" });
+  assert.ok(SOURCES.some((s) => s.path === "/tenis-ayakkabilari"));
+  const shoe = { id: "/asics-gel-resolution", name: "Asics Gel-Resolution X Erkek Tenis Ayakkabısı", brand: "Asics", price: 7999, image: "i", thumb: "t" };
+  const cat = buildCatalog({ "/tenis-ayakkabilari": [shoe] }, "x");
+  assert.deepEqual(inCat(cat, "tenis-ayakkabi").map((p) => p.id), ["/asics-gel-resolution"]);
+});
+
 const fake = (n) => ({
   fetchedAt: "x", categories: CATEGORIES,
-  products: Array.from({ length: n }, (_, i) => ({ id: `/p${i}`, categories: [CATEGORIES[i % 6].id] })),
+  products: Array.from({ length: n }, (_, i) => ({ id: `/p${i}`, categories: [CATEGORIES[i % CATEGORIES.length].id] })),
 });
 
 test("güvenlik kapısı", () => {

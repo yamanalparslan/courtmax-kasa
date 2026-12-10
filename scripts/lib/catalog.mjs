@@ -15,6 +15,7 @@ export const CATEGORIES = [
   { id: "tenis-raket", name: "Tenis Raket" },
   { id: "tenis-aksesuar", name: "Tenis Aksesuar" },
   { id: "tenis-top", name: "Tenis Top" },
+  { id: "tenis-ayakkabi", name: "Tenis Ayakkabı" },
 ];
 
 /** Kazınacak liste sayfaları. Sıra önemli: raket listesi `/padel`'den önce. */
@@ -24,6 +25,7 @@ export const SOURCES = [
   { path: "/tenis-raketleri" },
   { path: "/tenis-toplari" },
   { path: "/tenis-aksesuarlari" },
+  { path: "/tenis-ayakkabilari" },
 ];
 
 const DIRECT = {
@@ -31,6 +33,7 @@ const DIRECT = {
   "/tenis-raketleri": "tenis-raket",
   "/tenis-toplari": "tenis-top",
   "/tenis-aksesuarlari": "tenis-aksesuar",
+  "/tenis-ayakkabilari": "tenis-ayakkabi",
 };
 
 /**

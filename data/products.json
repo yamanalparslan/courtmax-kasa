@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T11:19:35.295Z",
+  "fetchedAt": "2026-12-10T11:25:11.700Z",
   "categories": [
     {
       "id": "padel-raket",
@@ -24,6 +24,10 @@
     {
       "id": "tenis-top",
       "name": "Tenis Top"
+    },
+    {
+      "id": "tenis-ayakkabi",
+      "name": "Tenis Ayakkabı"
     }
   ],
   "products": [
@@ -98,8 +102,8 @@
       "name": "Babolat Stima Energy Padel Tenis Raketi",
       "brand": "Babolat",
       "price": 13299,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-babolat-stima-energ-b8e-92.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-babolat-stima-energ-b8e-92.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-babolat-stima-energ-b8e-92.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-babolat-stima-energ-b8e-92.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -109,8 +113,8 @@
       "name": "Head Extreme Pro 370 gr Padel Tenis Raketi",
       "brand": "Head",
       "price": 15500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-extreme-pro-37-f81-b2.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-extreme-pro-37-f81-b2.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-extreme-pro-37-f81-b2.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-extreme-pro-37-f81-b2.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -120,8 +124,8 @@
       "name": "Head Radical Motion 355 gr Padel Tenis Raketi",
       "brand": "Head",
       "price": 13950,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-radical-motion-927abe.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-radical-motion-927abe.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-radical-motion-927abe.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-head-radical-motion-927abe.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -131,8 +135,8 @@
       "name": "Nox AT10 Genius 12K Alum Xtrem 360-370 gr By Agustin Tapia Padel Tenis Raketi",
       "brand": "NOX",
       "price": 21500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-12k--19e35.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-12k--19e35.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-12k--19e35.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-12k--19e35.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -142,8 +146,8 @@
       "name": "Nox AT10 Genius 18K Alum 360-375 gr Padel Tenis Raketi",
       "brand": "NOX",
       "price": 21500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-8-31a7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-8-31a7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-8-31a7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-8-31a7.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -153,8 +157,8 @@
       "name": "Wilson Optix V2 Power Blue Padel Tenis Raketi L2",
       "brand": "Wilson",
       "price": 9400,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-2a1d-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-2a1d-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-2a1d-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-2a1d-4.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -164,8 +168,8 @@
       "name": "Wilson Optix V2 Power Red Padel Tenis Raketi L2",
       "brand": "Wilson",
       "price": 9400,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-61a9ac.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-61a9ac.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-61a9ac.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v2-61a9ac.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -175,8 +179,8 @@
       "name": "Babolat Air Origin 345 gr Padel Tenis Raketi",
       "brand": "Babolat",
       "price": 7999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-babolat-air-ori-5b-62f.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-babolat-air-ori-5b-62f.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-babolat-air-ori-5b-62f.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-babolat-air-ori-5b-62f.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -186,8 +190,8 @@
       "name": "Head Monster Kids 300 gr Çocuk Padel Tenis Raketi",
       "brand": "Head",
       "price": 6500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/junior-cocuk-padel-raketi-head-monster-a57-44.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/junior-cocuk-padel-raketi-head-monster-a57-44.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/junior-cocuk-padel-raketi-head-monster-a57-44.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/junior-cocuk-padel-raketi-head-monster-a57-44.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -197,8 +201,8 @@
       "name": "Nox AT10 Genius Attack 12K Alum Xtrem 360-370 gr By Agustin Tapia Padel Tenis Raketi",
       "brand": "NOX",
       "price": 19900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-att--42f8-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-att--42f8-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-att--42f8-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-at10-genius-att--42f8-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -208,8 +212,8 @@
       "name": "Wilson Blade LS V4 355 gr Yeşil Padel Tenis Raketi L2",
       "brand": "Wilson",
       "price": 13990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-blade-ls-v4--a3-8cf.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-blade-ls-v4--a3-8cf.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-blade-ls-v4--a3-8cf.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-blade-ls-v4--a3-8cf.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -219,8 +223,8 @@
       "name": "Wilson Bela LS V3 355 gr Beyaz Padel Tenis Raketi L2",
       "brand": "Wilson",
       "price": 16400,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-bela-ls-v3-3-dca0-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-bela-ls-v3-3-dca0-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-bela-ls-v3-3-dca0-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-wilson-bela-ls-v3-3-dca0-4.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -230,8 +234,8 @@
       "name": "Wilson Optix V1 360 gr Siyah Padel Tenis Raketi L2",
       "brand": "Wilson",
       "price": 8800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v1-bf-eab.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v1-bf-eab.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v1-bf-eab.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-v1-bf-eab.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -241,8 +245,8 @@
       "name": "Wilson Optix XP 360 gr Kırmızı Padel Raket Set",
       "brand": "Wilson",
       "price": 10990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-xp-a7cc-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-xp-a7cc-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-xp-a7cc-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/baslangic-padel-raketi-wilson-optix-xp-a7cc-4.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -252,8 +256,8 @@
       "name": "Nox AT10 Genius 18K Alum Buenos Aires Exclusive Edition 360-375 gr Padel Tenis Raketi",
       "brand": "NOX",
       "price": 24900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10--8eb6-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10--8eb6-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10--8eb6-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10--8eb6-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -263,8 +267,8 @@
       "name": "Nox X-0ne 360-375 gr Padel Tenis Raketi",
       "brand": "NOX",
       "price": 8500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-x-0ne-360--4f7f-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-x-0ne-360--4f7f-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-x-0ne-360--4f7f-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-x-0ne-360--4f7f-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -274,8 +278,8 @@
       "name": "Nox ML10 Ventus Control 3K by Miguel Lamperti 360-370 gr Padel Tenis Raketi",
       "brand": "NOX",
       "price": 18900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-ml10-ventus-con-c-8054.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-ml10-ventus-con-c-8054.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-ml10-ventus-con-c-8054.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raketi-nox-ml10-ventus-con-c-8054.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -285,8 +289,8 @@
       "name": "Bullpadel Hack 05 Hybrid 27 365-375 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 24990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-bce8f-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-bce8f-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-bce8f-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-bce8f-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -296,8 +300,8 @@
       "name": "Bullpadel Vertex 05 Hybrid 27 365-375 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 24990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-c-1894.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-c-1894.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-c-1894.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-c-1894.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -307,8 +311,8 @@
       "name": "Bullpadel Vertex 05 Comfort 27 360-370 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-016bce.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-016bce.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-016bce.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-016bce.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -318,8 +322,8 @@
       "name": "Bullpadel Vertex 05 W 27 350-360 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-a-53e7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-a-53e7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-a-53e7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-a-53e7.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -395,8 +399,8 @@
       "name": "Bullpadel Flow Legend 27 350-360 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--b957-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--b957-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--b957-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--b957-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -406,8 +410,8 @@
       "name": "Bullpadel Elite 02 27 350-360 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--7f8d5.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--7f8d5.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--7f8d5.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade--7f8d5.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -417,8 +421,8 @@
       "name": "Bullpadel Pearl 27 355-365 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-d-9580.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-d-9580.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-d-9580.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-d-9580.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -428,8 +432,8 @@
       "name": "Bullpadel Wonder 27 350-360 gr Padel Tenis Raketi",
       "brand": "Bullpadel",
       "price": 21490,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-b255c1.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-b255c1.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-b255c1.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-bullpade-b255c1.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -439,8 +443,8 @@
       "name": "Nox Genius 18K Alum by Agustin Tapia 2027 Padel Raketi",
       "brand": "NOX",
       "price": 25900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-af7-12.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-af7-12.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-af7-12.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-at10-af7-12.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -450,8 +454,8 @@
       "name": "Nox Genius Attack 18K Alum by Agustin Tapia 2027 Padel Raketi",
       "brand": "NOX",
       "price": 24900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raketi-nox-at10-genius-attack-18-10-8d7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raketi-nox-at10-genius-attack-18-10-8d7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raketi-nox-at10-genius-attack-18-10-8d7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raketi-nox-at10-genius-attack-18-10-8d7.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -461,8 +465,8 @@
       "name": "Nox Genius 12K Alum Xtrem by Agustin Tapia 2027 Padel Raketi",
       "brand": "NOX",
       "price": 24900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-bab-45.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-bab-45.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-bab-45.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-bab-45.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -472,8 +476,8 @@
       "name": "Nox Genius Attack 12K Alum Xtrem by Agustin Tapia 2027 Padel Raketi",
       "brand": "NOX",
       "price": 24900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-34f435.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-34f435.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-34f435.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-geni-34f435.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -483,8 +487,8 @@
       "name": "Nox Ventus Hybrid 12K Xtrem by Edu Alonso 2027 Padel Raketi",
       "brand": "NOX",
       "price": 22900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent--4bd9-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent--4bd9-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent--4bd9-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent--4bd9-.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -494,8 +498,8 @@
       "name": "Nox Ventus Attack 12K Xtrem by Aimar Goni 2027 Padel Raketi",
       "brand": "NOX",
       "price": 22900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent-679a-c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent-679a-c.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent-679a-c.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ileri-pro-seviye-padel-raketi-nox-vent-679a-c.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -505,8 +509,8 @@
       "name": "Nox ML10 Pro Cup Light by Miguel Lamperti 2027 Padel Raketi",
       "brand": "NOX",
       "price": 10900,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-ml10-pro--9d01f3.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-ml10-pro--9d01f3.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-ml10-pro--9d01f3.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/orta-seviye-padel-raketi-nox-ml10-pro--9d01f3.jpg",
       "categories": [
         "padel-raket"
       ]
@@ -560,8 +564,8 @@
       "name": "Babolat Ace Padel 3lü Padel Top",
       "brand": "Babolat",
       "price": 700,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-babolat-ace-padel-3lu-26ea-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-babolat-ace-padel-3lu-26ea-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-babolat-ace-padel-3lu-26ea-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-babolat-ace-padel-3lu-26ea-4.jpg",
       "categories": [
         "padel-top"
       ]
@@ -571,8 +575,8 @@
       "name": "Babolat Pro Tour 2.0 Beyaz Overgrip 3lü",
       "brand": "Babolat",
       "price": 700,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-tour-2-796e-b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-tour-2-796e-b.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-tour-2-796e-b.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-tour-2-796e-b.jpg",
       "categories": [
         "padel-aksesuar",
         "tenis-aksesuar"
@@ -583,8 +587,8 @@
       "name": "Wilson Premier Padel 3lü Padel Top",
       "brand": "Wilson",
       "price": 800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-wilson-premier-padel--93c65b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-wilson-premier-padel--93c65b.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-wilson-premier-padel--93c65b.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-wilson-premier-padel--93c65b.jpg",
       "categories": [
         "padel-top"
       ]
@@ -594,8 +598,8 @@
       "name": "Wilson Padel Guard Padel Raket Kafa Koruyucu Bandı",
       "brand": "Wilson",
       "price": 800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-wilson-padel-guard-padel-raket--941b-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-wilson-padel-guard-padel-raket--941b-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-wilson-padel-guard-padel-raket--941b-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-wilson-padel-guard-padel-raket--941b-.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -605,8 +609,8 @@
       "name": "Wilson Padel Pro Padel Raket Overgrip Beyaz 3lü",
       "brand": "Wilson",
       "price": 850,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-padel-pro-padel-raket-over-4aa8-a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-padel-pro-padel-raket-over-4aa8-a.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-padel-pro-padel-raket-over-4aa8-a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-padel-pro-padel-raket-over-4aa8-a.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -616,8 +620,8 @@
       "name": "Head Padel Pro Padel Raket Overgrip Beyaz 3lü",
       "brand": "Head",
       "price": 650,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-head-padel-pro-padel-raket-overgr--448b-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-head-padel-pro-padel-raket-overgr--448b-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-head-padel-pro-padel-raket-overgr--448b-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-head-padel-pro-padel-raket-overgr--448b-.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -627,8 +631,8 @@
       "name": "Babolat Padel Raket Bileklik Kayışı Beyaz Pembe",
       "brand": "Babolat",
       "price": 799,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-5f58-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-5f58-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-5f58-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-5f58-4.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -638,8 +642,8 @@
       "name": "Babolat Padel Raket Bileklik Kayışı Turkuaz",
       "brand": "Babolat",
       "price": 799,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-ad4a4d.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-ad4a4d.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-ad4a4d.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-babolat-padel-raket-bileklik-k-ad4a4d.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -649,8 +653,8 @@
       "name": "Babolat Pro Response Beyaz Overgrip 3lü",
       "brand": "Babolat",
       "price": 700,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-response-beyaz-overgr--9937c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-response-beyaz-overgr--9937c.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-response-beyaz-overgr--9937c.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-pro-response-beyaz-overgr--9937c.jpg",
       "categories": [
         "padel-aksesuar",
         "tenis-aksesuar"
@@ -661,8 +665,8 @@
       "name": "Head Padel ProS+ 3lü Padel Top",
       "brand": "Head",
       "price": 600,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-head-padel-pros-3lu-p--d823b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-head-padel-pros-3lu-p--d823b.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-head-padel-pros-3lu-p--d823b.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-head-padel-pros-3lu-p--d823b.jpg",
       "categories": [
         "padel-top"
       ]
@@ -672,8 +676,8 @@
       "name": "Head Tour CrossBody Bag Padel Bel Raket Çantası",
       "brand": "Head",
       "price": 2250,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raket-cantasi-head-tour-cr-95-21a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raket-cantasi-head-tour-cr-95-21a.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raket-cantasi-head-tour-cr-95-21a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-raket-cantasi-head-tour-cr-95-21a.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -683,8 +687,8 @@
       "name": "Babolat Backpack Court Lite Dark Blue Tenis Sırt Çantası",
       "brand": "Babolat",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-sirt-cantasi-babolat-backpack-co-ffb-b8.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-sirt-cantasi-babolat-backpack-co-ffb-b8.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-sirt-cantasi-babolat-backpack-co-ffb-b8.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-sirt-cantasi-babolat-backpack-co-ffb-b8.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -694,8 +698,8 @@
       "name": "Courtmax Padel Raket Askı Aparatı",
       "brand": "Courtmax",
       "price": 449,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-courtmax-padel-raket-aski-apar-3-91ef.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-courtmax-padel-raket-aski-apar-3-91ef.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-courtmax-padel-raket-aski-apar-3-91ef.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-courtmax-padel-raket-aski-apar-3-91ef.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -705,10 +709,11 @@
       "name": "Joma Point Men 2532 Beyaz Erkek Tenis Ayakkabısı",
       "brand": "Joma",
       "price": 3899,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
       "categories": [
-        "padel-aksesuar"
+        "padel-aksesuar",
+        "tenis-ayakkabi"
       ]
     },
     {
@@ -738,8 +743,8 @@
       "name": "Wilson Tour Padel Backpack Red Padel Sırt Çantası",
       "brand": "Wilson",
       "price": 6500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-tour-padel-b-f62-4a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-tour-padel-b-f62-4a.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-tour-padel-b-f62-4a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-tour-padel-b-f62-4a.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -749,8 +754,8 @@
       "name": "Wilson Bela DNA Backpack Black Padel Sırt Çantası",
       "brand": "Wilson",
       "price": 7600,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-bela-dna-bac-575499.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-bela-dna-bac-575499.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-bela-dna-bac-575499.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-wilson-bela-dna-bac-575499.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -760,8 +765,8 @@
       "name": "Wilson AbsorbX Padel Raket Overgrip Kırmızı 3lü",
       "brand": "Wilson",
       "price": 850,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-absorbx-padel-raket-overgr-eb7-84.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-absorbx-padel-raket-overgr-eb7-84.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-absorbx-padel-raket-overgr-eb7-84.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-absorbx-padel-raket-overgr-eb7-84.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -771,8 +776,8 @@
       "name": "Babolat Backpack Court Lite Siyah Tenis Sırt Çantası",
       "brand": "Babolat",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-babolat-backpack-co-49-0a7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-babolat-backpack-co-49-0a7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-babolat-backpack-co-49-0a7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-sirt-cantasi-babolat-backpack-co-49-0a7.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -782,8 +787,8 @@
       "name": "Nox ML10 Team Siyah Mavi Padel Raket Çantası",
       "brand": "NOX",
       "price": 6500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-team-siya-a8-953.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-team-siya-a8-953.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-team-siya-a8-953.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-team-siya-a8-953.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -793,8 +798,8 @@
       "name": "Nox Street Series Sky Blue Padel Raket Çantası",
       "brand": "NOX",
       "price": 7500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-street-series--c64705.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-street-series--c64705.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-street-series--c64705.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-street-series--c64705.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -804,10 +809,11 @@
       "name": "Nike Zoom Vapor 12 Hypersmash Yeşil Erkek Tenis Padel Ayakkabısı",
       "brand": "Nike",
       "price": 9999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
       "categories": [
-        "padel-aksesuar"
+        "padel-aksesuar",
+        "tenis-ayakkabi"
       ]
     },
     {
@@ -815,8 +821,8 @@
       "name": "PinQ Pembe 3lü Padel Top",
       "brand": "PinkQ",
       "price": 750,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-pinq-pembe-3lu-padel--708-cd.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-pinq-pembe-3lu-padel--708-cd.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-pinq-pembe-3lu-padel--708-cd.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-tenis-topu-pinq-pembe-3lu-padel--708-cd.jpg",
       "categories": [
         "padel-top"
       ]
@@ -826,8 +832,8 @@
       "name": "Staneg Go Tenis ve Padel Top Atma Makinesi Kırmızı",
       "brand": "Staneg",
       "price": 64999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-go-tenis-top-atma-makin-50b-4c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-go-tenis-top-atma-makin-50b-4c.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-go-tenis-top-atma-makin-50b-4c.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-go-tenis-top-atma-makin-50b-4c.jpg",
       "categories": [
         "padel-aksesuar",
         "tenis-aksesuar"
@@ -838,8 +844,8 @@
       "name": "Nox Luxury Master Series Black White Padel Raket Çantası",
       "brand": "NOX",
       "price": 9500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-luxury-master--d7-464.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-luxury-master--d7-464.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-luxury-master--d7-464.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-luxury-master--d7-464.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -849,8 +855,8 @@
       "name": "Nox AT10 Competition XL Compact Siyah Gri Padel Raket Çantası",
       "brand": "NOX",
       "price": 9500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-at10-competiti--9e9bd.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-at10-competiti--9e9bd.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-at10-competiti--9e9bd.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-at10-competiti--9e9bd.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -860,8 +866,8 @@
       "name": "Nox ML10 Competition XL Compact Siyah Kırmızı Padel Raket Çantası",
       "brand": "NOX",
       "price": 9500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -871,10 +877,11 @@
       "name": "Asics Gel Challenger 15 Mavi Kadın Padel Ayakkabısı",
       "brand": "Asics",
       "price": 6999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
       "categories": [
-        "padel-aksesuar"
+        "padel-aksesuar",
+        "tenis-ayakkabi"
       ]
     },
     {
@@ -882,8 +889,8 @@
       "name": "Joma Slam Men 2501 Siyah Erkek Padel Ayakkabısı",
       "brand": "Joma",
       "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -893,8 +900,8 @@
       "name": "Joma Slam Men 2508 Sarı Erkek Padel Ayakkabısı",
       "brand": "Joma",
       "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -904,8 +911,8 @@
       "name": "Joma Slam Men 2517 Mavi Erkek Padel Ayakkabısı",
       "brand": "Joma",
       "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -915,8 +922,8 @@
       "name": "Joma Slam Men 2501 Siyah Turuncu Erkek Padel Ayakkabısı",
       "brand": "Joma",
       "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
       "categories": [
         "padel-aksesuar"
       ]
@@ -1014,8 +1021,8 @@
       "name": "Babolat Boost Aero 260gr Yetişkin Tenis Raketi (27",
       "brand": "Babolat",
       "price": 8299,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1025,8 +1032,8 @@
       "name": "Babolat Pure Aero Lite Gen9 270 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Babolat",
       "price": 16999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1036,8 +1043,8 @@
       "name": "Head Speed Tour 2026 305 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Head",
       "price": 20500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1047,8 +1054,8 @@
       "name": "Wilson Blade 98 16X19 V10 305 gr Performans Yetişkin Raketi (27",
       "brand": "Wilson",
       "price": 19990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1058,8 +1065,8 @@
       "name": "Wilson Defyer V1 300 gr Performans Yetişkin Raketi (27",
       "brand": "Wilson",
       "price": 19790,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1069,8 +1076,8 @@
       "name": "Head IG Radical Xceed 270 gr Yetişkin Tenis Raketi (27",
       "brand": "Head",
       "price": 8250,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-head-ig-radical--55b0a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-head-ig-radical--55b0a.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-head-ig-radical--55b0a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-head-ig-radical--55b0a.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1080,8 +1087,8 @@
       "name": "Head Boom MP L 275 gr Yetişkin Performans Tenis Raketi Mavi (27",
       "brand": "Head",
       "price": 18000,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e26d01.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e26d01.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e26d01.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e26d01.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1091,8 +1098,8 @@
       "name": "Head Boom MP L 275 gr Yetişkin Performans Tenis Raketi Mavi (27",
       "brand": "Head",
       "price": 18000,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e9878.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e9878.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e9878.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-boom-mp--e9878.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1102,8 +1109,8 @@
       "name": "Head Speed Pro 310 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Head",
       "price": 16500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1113,8 +1120,8 @@
       "name": "Wilson Blade 101 Team V10 275 gr Yetişkin Tenis Raketi (27",
       "brand": "Wilson",
       "price": 13890,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1124,8 +1131,8 @@
       "name": "Dunlop Tristorm Elite 100 270 Gr Yetişkin Tenis Raketi (27",
       "brand": "Dunlop",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1135,8 +1142,8 @@
       "name": "Babolat Aero Junior 25 Çocuk Tenis Raketi (25/Grip L000)",
       "brand": "Babolat",
       "price": 5599,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1212,8 +1219,8 @@
       "name": "Head Pro 3lü Tenis Topu",
       "brand": "Head",
       "price": 550,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-pro-3lu-tenis-topu-5-8dde.jpeg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-pro-3lu-tenis-topu-5-8dde.jpeg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-pro-3lu-tenis-topu-5-8dde.jpeg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-pro-3lu-tenis-topu-5-8dde.jpeg",
       "categories": [
         "tenis-top"
       ]
@@ -1223,8 +1230,8 @@
       "name": "Head Team 3lü Tenis Topu",
       "brand": "Head",
       "price": 400,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-team-3lu-tenis-topu-23e2d7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-team-3lu-tenis-topu-23e2d7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-team-3lu-tenis-topu-23e2d7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-team-3lu-tenis-topu-23e2d7.jpg",
       "categories": [
         "tenis-top"
       ]
@@ -1234,8 +1241,8 @@
       "name": "Head Stage 1 Yeşil Noktalı 3lü Tenis Topu",
       "brand": "Head",
       "price": 550,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-1-yesil-noktali--4-0519.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-1-yesil-noktali--4-0519.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-1-yesil-noktali--4-0519.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-1-yesil-noktali--4-0519.jpg",
       "categories": [
         "tenis-top"
       ]
@@ -1245,8 +1252,8 @@
       "name": "Head Stage 2 Turuncu Noktalı 3lü Tenis Topu",
       "brand": "Head",
       "price": 550,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-2-turuncu-noktal-89955c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-2-turuncu-noktal-89955c.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-2-turuncu-noktal-89955c.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/tenis-topu-head-stage-2-turuncu-noktal-89955c.jpg",
       "categories": [
         "tenis-top"
       ]
@@ -1322,8 +1329,8 @@
       "name": "Luxilon LXN Dampner 2li Titreşim Önleyici",
       "brand": "Luxilon",
       "price": 650,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-luxilon-lxn-dampner-2li-titres-11a7ba.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-luxilon-lxn-dampner-2li-titres-11a7ba.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-luxilon-lxn-dampner-2li-titres-11a7ba.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-luxilon-lxn-dampner-2li-titres-11a7ba.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1333,8 +1340,8 @@
       "name": "Wilson Roland Garros Dampner 2li Titreşim Önleyici",
       "brand": "Wilson",
       "price": 850,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-roland-garros-dampner-2li--396a-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-roland-garros-dampner-2li--396a-4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-roland-garros-dampner-2li--396a-4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-roland-garros-dampner-2li--396a-4.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1344,8 +1351,8 @@
       "name": "Head Protection Tape Raket Kafa Bandı",
       "brand": "Head",
       "price": 800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-b91b7d.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-b91b7d.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-b91b7d.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-b91b7d.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1355,8 +1362,8 @@
       "name": "Head Wrist Band 5",
       "brand": "Head",
       "price": 700,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-5-beyaz-tenis-e2-be1.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-5-beyaz-tenis-e2-be1.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-5-beyaz-tenis-e2-be1.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-5-beyaz-tenis-e2-be1.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1366,8 +1373,8 @@
       "name": "Head Wrist Band 2.5",
       "brand": "Head",
       "price": 500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-59803-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-59803-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-59803-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-59803-.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1377,8 +1384,8 @@
       "name": "Head Wrist Band 2.5",
       "brand": "Head",
       "price": 500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-7-4c2e.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-7-4c2e.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-7-4c2e.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-head-wrist-band-2-7-4c2e.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1388,8 +1395,8 @@
       "name": "Asics Performance Tenis Visor Lacivert",
       "brand": "Asics",
       "price": 1439,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-asics-performance-tenis-visor-la-88d4-c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-asics-performance-tenis-visor-la-88d4-c.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-asics-performance-tenis-visor-la-88d4-c.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-asics-performance-tenis-visor-la-88d4-c.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1399,8 +1406,8 @@
       "name": "Babolat Vs Original Beyaz Overgrip 3lü",
       "brand": "Babolat",
       "price": 700,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-vs-original-beyaz-overgri--cbe6-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-vs-original-beyaz-overgri--cbe6-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-vs-original-beyaz-overgri--cbe6-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-babolat-vs-original-beyaz-overgri--cbe6-.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1410,8 +1417,8 @@
       "name": "Head Zverev Dampner Tenis Raket Titreşim Önleyici 2li",
       "brand": "Head",
       "price": 450,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-zverev-dampner--40-064.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-zverev-dampner--40-064.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-zverev-dampner--40-064.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-zverev-dampner--40-064.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1421,8 +1428,8 @@
       "name": "Head Djokovic Dampner Tenis Raket Titreşim Önleyici 2li",
       "brand": "Head",
       "price": 450,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-djokovic-dampne-4576c6.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-djokovic-dampne-4576c6.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-djokovic-dampne-4576c6.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-head-djokovic-dampne-4576c6.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1432,8 +1439,8 @@
       "name": "Wilson Pro Comfort Siyah Overgrip 3 lü",
       "brand": "Wilson",
       "price": 850,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-pro-comfort-siyah-overgrip-aaead4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-pro-comfort-siyah-overgrip-aaead4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-pro-comfort-siyah-overgrip-aaead4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/grip-wilson-pro-comfort-siyah-overgrip-aaead4.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1443,8 +1450,8 @@
       "name": "Nike Dri Fit Ace Siyah Tenis Vizörü",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-siyah-tenis-viz-f54-8f.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-siyah-tenis-viz-f54-8f.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-siyah-tenis-viz-f54-8f.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-siyah-tenis-viz-f54-8f.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1454,8 +1461,8 @@
       "name": "Nike Dri Fit Ace Beyaz Tenis Vizörü",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-beyaz-tenis-viz-8f-134.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-beyaz-tenis-viz-8f-134.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-beyaz-tenis-viz-8f-134.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/vizor-nike-dri-fit-ace-beyaz-tenis-viz-8f-134.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1465,8 +1472,8 @@
       "name": "Nike Club Cap Beyaz Tenis Şapkası",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1476,8 +1483,8 @@
       "name": "Nike Club Cap Siyah Tenis Şapkası",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-siyah-tenis-sapkas-ef-815.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-siyah-tenis-sapkas-ef-815.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-siyah-tenis-sapkas-ef-815.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-siyah-tenis-sapkas-ef-815.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1487,8 +1494,8 @@
       "name": "Nike Club Cap Mavi Tenis Şapkası",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-mavi-tenis-sapkasi-4af6-b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-mavi-tenis-sapkasi-4af6-b.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-mavi-tenis-sapkasi-4af6-b.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-mavi-tenis-sapkasi-4af6-b.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1498,8 +1505,8 @@
       "name": "Staneg Pro AI Tenis Top Atma Makinesi",
       "brand": "Staneg",
       "price": 80000,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-pro-ai-tenis-top-atma-m-210e1-.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-pro-ai-tenis-top-atma-m-210e1-.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-pro-ai-tenis-top-atma-m-210e1-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-staneg-pro-ai-tenis-top-atma-m-210e1-.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1509,8 +1516,8 @@
       "name": "Head Protection Tape Raket Kafa Bandı Beyaz",
       "brand": "Head",
       "price": 800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-314-56.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-314-56.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-314-56.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/ekipman-head-protection-tape-raket-kaf-314-56.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1520,8 +1527,8 @@
       "name": "Asics Wrist Band Neon Yeşil Tenis Bileklik",
       "brand": "Asics",
       "price": 699,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-neon-yesil-t-7acb4e.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-neon-yesil-t-7acb4e.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-neon-yesil-t-7acb4e.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-neon-yesil-t-7acb4e.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1557,6 +1564,83 @@
       "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/ekipman-tourna-ballport-top-sepeti-kirmi-8789.jpg",
       "categories": [
         "tenis-aksesuar"
+      ]
+    },
+    {
+      "id": "/asics-gel-resolution-x-kadin-siyah-kirmizi-tenis-ayakkabisi",
+      "name": "Asics Gel Resolution X Kadın Siyah Kırmızı Tenis Ayakkabısı",
+      "brand": "Asics",
+      "price": 9199,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-asics-gel-resol-0c3c6-.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-asics-gel-resol-0c3c6-.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/asics-gel-resolution-x-erkek-siyah-yesil-tenis-ayakkabisi",
+      "name": "Asics Gel Resolution X Erkek Siyah Yeşil Tenis Ayakkabısı",
+      "brand": "Asics",
+      "price": 9199,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-asics-gel-resol-070-41.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-asics-gel-resol-070-41.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/asics-gel-dedicate-8-erkek-yesil-tenis-ayakkabisi",
+      "name": "Asics Gel-Dedicate 8 Erkek Yeşil Tenis Ayakkabısı",
+      "brand": "Asics",
+      "price": 4999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-asics-gel-dedic-8eda9d.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-asics-gel-dedic-8eda9d.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/asics-gel-dedicate-8-kadin-lacivert-tenis-ayakkabisi",
+      "name": "Asics Gel-Dedicate 8 Kadın Lacivert Tenis Ayakkabısı",
+      "brand": "Asics",
+      "price": 4999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/kadin-tenis-ayakkabisi-asics-gel-dedic-5f8020.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/kadin-tenis-ayakkabisi-asics-gel-dedic-5f8020.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/nike-court-jr-vapor-x-beyaz-volt-cocuk-tenis-ayakkabisi",
+      "name": "Nike Court Jr Vapor X Beyaz Volt Çocuk Tenis Ayakkabısı",
+      "brand": "Nike",
+      "price": 5099,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/cocuk-tenis-ayakkabisi-nike-court-jr-v-4e-0f2.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/cocuk-tenis-ayakkabisi-nike-court-jr-v-4e-0f2.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/nike-vapor-lite-3-hc-beyaz-kadin-tenis-ayakkabisi",
+      "name": "Nike Vapor Lite 3 HC Beyaz Kadın Tenis Ayakkabısı",
+      "brand": "Nike",
+      "price": 5099,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/kadin-tenis-ayakkabisi-nike-vapor-lite-720c3a.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/kadin-tenis-ayakkabisi-nike-vapor-lite-720c3a.jpg",
+      "categories": [
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/nike-court-jr-vapor-x-siyah-lame-cocuk-tenis-ayakkabisi",
+      "name": "Nike Court Jr Vapor X Siyah Lame Çocuk Tenis Ayakkabısı",
+      "brand": "Nike",
+      "price": 5099,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-ayakkabisi-nike-court-jr-v--85e4d.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-ayakkabisi-nike-court-jr-v--85e4d.jpg",
+      "categories": [
+        "tenis-ayakkabi"
       ]
     }
   ]
