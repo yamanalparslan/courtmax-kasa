@@ -1,0 +1,68 @@
+# CourtMax'ten fiyat ve stok çeker, data/products.json'u günceller, yayınlar.
+#
+# Gün içinde iki saatte bir: 07:30, 09:30, …, 21:30 Türkiye saati. Mağazada
+# satılan son ürün siteden düşünce uygulamadan da en geç iki saatte düşsün.
+# courtmax-padel'in 04:00 UTC kazımasıyla çakışmıyor.
+#
+# Kazıyıcı kötü sonuçta (boş kategori, yarıdan fazla düşüş, fiyatsız kart
+# oranı) 1 ile çıkar ve dosyaya dokunmaz; o zaman commit de yayın da olmaz,
+# önceki fiyatlar yayında kalır.
+name: Fiyat ve stok güncelle
+
+on:
+  schedule:
+    - cron: "30 4-18/2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kasa-scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Testler
+        run: npm test
+
+      - name: Kazı
+        env:
+          BROWSER_PATH: /usr/bin/google-chrome
+        run: node scripts/scrape.mjs
+
+      # Her başarılı koşu commit ediliyor (ürünler aynı olsa bile):
+      # fetchedAt son başarılı kontrolün zamanı ve uygulamadaki tarih ona dayanıyor.
+      - name: Commit ve push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ADET=$(node -e 'console.log(require("./data/products.json").products.length)')
+          git add data/products.json
+          git commit -m "chore(veri): fiyat ve stok — ${ADET} ürün"
+
+          # main bu arada ilerlemiş olabilir; üstüne alıp yeniden dene.
+          for deneme in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          echo "::error::data/products.json main'e gönderilemedi."
+          exit 1
+
+  deploy:
+    needs: scrape
+    uses: ./.github/workflows/deploy.yml
