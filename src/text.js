@@ -32,10 +32,13 @@ export function escapeHtml(s) {
 }
 
 /**
- * Çalışanın yazdığı ücreti tam liraya çevirir: "450", "1.200", " 1200 ₺ ".
- * Kuruş (virgül) ya da başka karakter içeren yazım tam lira değildir: NaN.
+ * Çalışanın yazdığı ücreti tam liraya çevirir: "450", "1.200", "1 200",
+ * " 1200 ₺ ". Nokta ve boşluk yalnız üçlü binlik gruplarda kabul edilir;
+ * "450.00", "12.5" ya da "12,5" gibi kuruşlu yazım tam lira değildir: NaN.
  */
 export function parseLira(text) {
-  const digits = String(text ?? "").replace(/[\s₺.]/g, "");
-  return /^\d+$/.test(digits) ? Number(digits) : NaN;
+  const s = String(text ?? "").replace("₺", "").trim();
+  if (/^\d+$/.test(s)) return Number(s);
+  if (/^\d{1,3}(\.\d{3})+$/.test(s) || /^\d{1,3}( \d{3})+$/.test(s)) return Number(s.replace(/[. ]/g, ""));
+  return NaN;
 }

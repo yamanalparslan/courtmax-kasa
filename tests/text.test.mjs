@@ -26,3 +26,12 @@ test("parseLira: tam lira, yerel yazım", () => {
   assert.equal(parseLira(" 1200 ₺ "), 1200);
   for (const bad of ["", "abc", "12,5", "4 5a", "₺"]) assert.ok(Number.isNaN(parseLira(bad)), bad);
 });
+
+test("parseLira: nokta ve boşluk yalnız binlik ayırıcı olarak", () => {
+  assert.equal(parseLira("1 200"), 1200);
+  assert.equal(parseLira("12.500"), 12500);
+  // Android sayı klavyesinde nokta var: kuruşlu yazım 10-100 kat fiyata dönmemeli.
+  for (const bad of ["12.5", "450.00", "1.2.3", ".450", "450.", "4 50", "1.20"]) {
+    assert.ok(Number.isNaN(parseLira(bad)), bad);
+  }
+});

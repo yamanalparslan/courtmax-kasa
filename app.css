@@ -179,13 +179,12 @@ button:disabled { cursor: default; opacity: 0.4; }
     repeating-linear-gradient(0deg, transparent 0 6px, var(--court) 6px 7px),
     var(--ground);
 }
+/* Not kordaj talimatı: kesilmez, tamamı okunur (en çok 60 karakter). */
 .cart-item .note {
   margin-top: 2px;
   font-size: 0.8125rem;
   color: var(--ink);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 /* ── Kordaj formu ───────────────────────────────────────────────────────── */
@@ -424,6 +423,9 @@ button:disabled { cursor: default; opacity: 0.4; }
   border-bottom: 1px solid var(--line);
   font-variant-numeric: tabular-nums;
 }
+/* Kordaj notu satış ayrıntısında da tam görünür; tutar tek satırda kalır. */
+.sale-items .name { display: block; -webkit-line-clamp: unset; overflow: visible; overflow-wrap: anywhere; }
+.sale-items li span:last-child { flex: none; white-space: nowrap; }
 .sale-detail h2 { margin: 0 0 8px; font-size: 1.125rem; }
 
 /* ── Sepet çubuğu ve sekme çubuğu ───────────────────────────────────────── */

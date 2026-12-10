@@ -42,11 +42,12 @@ self.addEventListener("install", (event) => {
     .open(DATA)
     .then((cache) => cache.add(new Request(PRODUCTS, { cache: "no-cache" })))
     .catch(() => {});
-  event.waitUntil(
-    Promise.all([caches.open(SHELL).then((cache) => cache.addAll(SHELL_FILES)), data]).then(() =>
-      self.skipWaiting(),
-    ),
-  );
+  // cache: "reload": tarayıcının HTTP önbelleğinden (GitHub Pages 10 dk)
+  // eski dosya alınmasın; yeni sürümün dosyaları hep birlikte gelsin.
+  const shell = caches
+    .open(SHELL)
+    .then((cache) => cache.addAll(SHELL_FILES.map((url) => new Request(url, { cache: "reload" }))));
+  event.waitUntil(Promise.all([shell, data]).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {

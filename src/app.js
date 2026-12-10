@@ -112,7 +112,8 @@ function renderProducts() {
 
   // Arama yazılıyken kordaj formu değil, arama sonuçları görünür.
   const kordaj = state.category === KORDAJ_TAB && !state.query.trim();
-  $("kordaj-form").hidden = !kordaj;
+  const form = $("kordaj-form"); // eski önbellekli sayfada yok (aşağıya bakın)
+  if (form) form.hidden = !kordaj;
   list.hidden = kordaj;
   if (kordaj) {
     empty.hidden = true;
@@ -298,9 +299,12 @@ document.addEventListener("click", (event) => {
   actions[btn.dataset.action]?.(btn);
 });
 
-$("kordaj-form").addEventListener("submit", (event) => {
+// `?.`: yayından hemen sonra önbellekten eski index.html (formsuz) ile yeni
+// app.js gelebiliyor; o açılışta uygulama kordajsız ama çalışır kalsın.
+let kordajSubmitUntil = 0;
+$("kordaj-form")?.addEventListener("submit", (event) => {
   event.preventDefault();
-  if (performance.now() < ignoreClicksUntil) return;
+  if (performance.now() < Math.max(ignoreClicksUntil, kordajSubmitUntil)) return;
   const price = parseLira($("kordaj-price").value);
   const error = $("kordaj-error");
   if (!(price >= 1 && price <= KORDAJ_MAX_PRICE)) {
@@ -312,6 +316,9 @@ $("kordaj-form").addEventListener("submit", (event) => {
   setCart(addKordaj(state.cart, { price, note: $("kordaj-note").value }, `kordaj:${crypto.randomUUID()}`));
   event.currentTarget.reset();
   error.hidden = true;
+  // Çift dokunmanın ikincisi boşalmış formu gönderip sahte hata göstermesin.
+  // Yalnız form: hemen ardından sepet çubuğuna dokunmak engellenmez.
+  kordajSubmitUntil = performance.now() + GHOST_TAP_MS;
   document.activeElement?.blur(); // klavye kapansın, sepet çubuğu görünsün
   toast("Kordaj sepete eklendi");
 });
