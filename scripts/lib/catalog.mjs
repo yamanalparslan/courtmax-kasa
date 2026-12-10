@@ -2,8 +2,9 @@
  * Kazınan sayfaları uygulamanın kataloğuna çevirir ve kötü kazımayı durdurur.
  *
  * Kurallar tasarımın 7.1 bölümünde. Özet: `/padel` sayfası karışık (raket,
- * top, aksesuar birlikte). Bir ürünün raket olduğunu `/padel-tenis-raketi`
- * listesinde bulunması söyler; kalanlar adına göre top ya da aksesuar.
+ * ayakkabı, top, aksesuar birlikte). Bir ürünün raket olduğunu
+ * `/padel-tenis-raketi`, ayakkabı olduğunu `/padel-ayakkabisi` listesinde
+ * bulunması söyler; kalanlar adına göre top ya da aksesuar.
  */
 
 import { normalizeTr } from "../../src/text.js";
@@ -12,15 +13,17 @@ export const CATEGORIES = [
   { id: "padel-raket", name: "Padel Raket" },
   { id: "padel-aksesuar", name: "Padel Aksesuar" },
   { id: "padel-top", name: "Padel Top" },
+  { id: "padel-ayakkabi", name: "Padel Ayakkabı" },
   { id: "tenis-raket", name: "Tenis Raket" },
   { id: "tenis-aksesuar", name: "Tenis Aksesuar" },
   { id: "tenis-top", name: "Tenis Top" },
   { id: "tenis-ayakkabi", name: "Tenis Ayakkabı" },
 ];
 
-/** Kazınacak liste sayfaları. Sıra önemli: raket listesi `/padel`'den önce. */
+/** Kazınacak liste sayfaları. */
 export const SOURCES = [
   { path: "/padel-tenis-raketi" },
+  { path: "/padel-ayakkabisi" },
   { path: "/padel" },
   { path: "/tenis-raketleri" },
   { path: "/tenis-toplari" },
@@ -30,6 +33,7 @@ export const SOURCES = [
 
 const DIRECT = {
   "/padel-tenis-raketi": "padel-raket",
+  "/padel-ayakkabisi": "padel-ayakkabi",
   "/tenis-raketleri": "tenis-raket",
   "/tenis-toplari": "tenis-top",
   "/tenis-aksesuarlari": "tenis-aksesuar",
@@ -46,7 +50,9 @@ export function isBallName(name) {
 }
 
 export function buildCatalog(pages, fetchedAt) {
-  const racketIds = new Set((pages["/padel-tenis-raketi"] ?? []).map((c) => c.id));
+  const idsOf = (path) => new Set((pages[path] ?? []).map((c) => c.id));
+  // `/padel`'deki raket ve ayakkabılar kendi listelerinden gelir.
+  const ownListIds = new Set([...idsOf("/padel-tenis-raketi"), ...idsOf("/padel-ayakkabisi")]);
   const byId = new Map();
 
   const put = (card, categoryId) => {
@@ -62,7 +68,7 @@ export function buildCatalog(pages, fetchedAt) {
   for (const [path, cards] of Object.entries(pages)) {
     for (const card of cards) {
       if (path === "/padel") {
-        if (racketIds.has(card.id)) continue;
+        if (ownListIds.has(card.id)) continue;
         put(card, isBallName(card.name) ? "padel-top" : "padel-aksesuar");
       } else if (DIRECT[path]) {
         put(card, DIRECT[path]);

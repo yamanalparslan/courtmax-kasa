@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T11:25:11.700Z",
+  "fetchedAt": "2026-12-10T11:33:05.908Z",
   "categories": [
     {
       "id": "padel-raket",
@@ -12,6 +12,10 @@
     {
       "id": "padel-top",
       "name": "Padel Top"
+    },
+    {
+      "id": "padel-ayakkabi",
+      "name": "Padel Ayakkabı"
     },
     {
       "id": "tenis-raket",
@@ -516,6 +520,119 @@
       ]
     },
     {
+      "id": "/joma-point-men-2532-beyaz-erkek-tenis-ayakkabisi",
+      "name": "Joma Point Men 2532 Beyaz Erkek Tenis Ayakkabısı",
+      "brand": "Joma",
+      "price": 3899,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
+      "categories": [
+        "padel-ayakkabi",
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/asics-gel-dedicate-8-siyah-erkek-padel-ayakkabisi",
+      "name": "Asics Gel Dedicate 8 Siyah Erkek Padel Ayakkabısı",
+      "brand": "Asics",
+      "price": 4999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-padel-ayakkabisi-asics-gel-dedic-7c-7c3.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-padel-ayakkabisi-asics-gel-dedic-7c-7c3.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/nike-zoom-vapor-12-hypersmash-yesil-erkek-tenis-padel-ayakkabisi",
+      "name": "Nike Zoom Vapor 12 Hypersmash Yeşil Erkek Tenis Padel Ayakkabısı",
+      "brand": "Nike",
+      "price": 9999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
+      "categories": [
+        "padel-ayakkabi",
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/asics-gel-challenger-15-mavi-kadin-padel-ayakkabisi",
+      "name": "Asics Gel Challenger 15 Mavi Kadın Padel Ayakkabısı",
+      "brand": "Asics",
+      "price": 6999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
+      "categories": [
+        "padel-ayakkabi",
+        "tenis-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2501-siyah-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2501 Siyah Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2508-sari-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2508 Sarı Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2517-mavi-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2517 Mavi Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2501-siyah-turuncu-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2501 Siyah Turuncu Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2502-beyaz-yesil-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2502 Beyaz Yeşil Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-4763-8.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-4763-8.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
+      "id": "/joma-slam-men-2512-beyaz-siyah-erkek-padel-ayakkabisi",
+      "name": "Joma Slam Men 2512 Beyaz Siyah Erkek Padel Ayakkabısı",
+      "brand": "Joma",
+      "price": 4200,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2--a3ff-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2--a3ff-.jpg",
+      "categories": [
+        "padel-ayakkabi"
+      ]
+    },
+    {
       "id": "/wilson-3lu-padel-topu",
       "name": "Wilson 3lü Padel Topu",
       "brand": "Wilson",
@@ -705,29 +822,6 @@
       ]
     },
     {
-      "id": "/joma-point-men-2532-beyaz-erkek-tenis-ayakkabisi",
-      "name": "Joma Point Men 2532 Beyaz Erkek Tenis Ayakkabısı",
-      "brand": "Joma",
-      "price": 3899,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-point-men--5bd717.jpg",
-      "categories": [
-        "padel-aksesuar",
-        "tenis-ayakkabi"
-      ]
-    },
-    {
-      "id": "/asics-gel-dedicate-8-siyah-erkek-padel-ayakkabisi",
-      "name": "Asics Gel Dedicate 8 Siyah Erkek Padel Ayakkabısı",
-      "brand": "Asics",
-      "price": 4999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-padel-ayakkabisi-asics-gel-dedic-7c-7c3.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-padel-ayakkabisi-asics-gel-dedic-7c-7c3.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
       "id": "/wilson-padel-tour-red-pro-bag-padel-raket-cantasi",
       "name": "Wilson Padel Tour Red Pro Bag Padel Raket Çantası",
       "brand": "Wilson",
@@ -805,18 +899,6 @@
       ]
     },
     {
-      "id": "/nike-zoom-vapor-12-hypersmash-yesil-erkek-tenis-padel-ayakkabisi",
-      "name": "Nike Zoom Vapor 12 Hypersmash Yeşil Erkek Tenis Padel Ayakkabısı",
-      "brand": "Nike",
-      "price": 9999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-nike-zoom-vapor-901c9e.jpg",
-      "categories": [
-        "padel-aksesuar",
-        "tenis-ayakkabi"
-      ]
-    },
-    {
       "id": "/pinq-pembe-3lu-padel-top",
       "name": "PinQ Pembe 3lü Padel Top",
       "brand": "PinkQ",
@@ -868,84 +950,6 @@
       "price": 9500,
       "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
       "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-raket-cantasi-nox-ml10-competiti-e-7d04.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/asics-gel-challenger-15-mavi-kadin-padel-ayakkabisi",
-      "name": "Asics Gel Challenger 15 Mavi Kadın Padel Ayakkabısı",
-      "brand": "Asics",
-      "price": 6999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/padel-ayakkabisi-asics-gel-challenger--22-832.jpg",
-      "categories": [
-        "padel-aksesuar",
-        "tenis-ayakkabi"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2501-siyah-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2501 Siyah Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-tenis-ayakkabisi-joma-slam-men-2-7-a0cd.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2508-sari-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2508 Sarı Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-b20-8b.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2517-mavi-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2517 Mavi Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-ca8fe7.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2501-siyah-turuncu-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2501 Siyah Turuncu Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=367,quality=85/34293/uploads/urunresimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-004062.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2502-beyaz-yesil-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2502 Beyaz Yeşil Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2-4763-8.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-padel-ayakkabisi-joma-slam-men-2-4763-8.jpg",
-      "categories": [
-        "padel-aksesuar"
-      ]
-    },
-    {
-      "id": "/joma-slam-men-2512-beyaz-siyah-erkek-padel-ayakkabisi",
-      "name": "Joma Slam Men 2512 Beyaz Siyah Erkek Padel Ayakkabısı",
-      "brand": "Joma",
-      "price": 4200,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/erkek-padel-ayakkabisi-joma-slam-men-2--a3ff-.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/erkek-padel-ayakkabisi-joma-slam-men-2--a3ff-.jpg",
       "categories": [
         "padel-aksesuar"
       ]

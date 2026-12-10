@@ -47,6 +47,17 @@ test("tenis ayakkabıları kendi kategorisinde", () => {
   assert.deepEqual(inCat(cat, "tenis-ayakkabi").map((p) => p.id), ["/asics-gel-resolution"]);
 });
 
+test("padel ayakkabıları aksesuardan ayrılır", () => {
+  assert.ok(CATEGORIES.some((c) => c.id === "padel-ayakkabi" && c.name === "Padel Ayakkabı"));
+  assert.ok(SOURCES.some((s) => s.path === "/padel-ayakkabisi"));
+  const shoe = { id: "/joma-slam-2501", name: "Joma Slam Men 2501 Siyah Erkek Padel Ayakkabısı", brand: "Joma", price: 3999, image: "i", thumb: "t" };
+  const grip = { id: "/grip", name: "Babolat Pro Tour 2.0 Overgrip 3lü", brand: "Babolat", price: 700, image: "i", thumb: "t" };
+  // `/padel` önce gelse de ayakkabı listesi belirleyici.
+  const cat = buildCatalog({ "/padel": [shoe, grip], "/padel-ayakkabisi": [shoe] }, "x");
+  assert.deepEqual(inCat(cat, "padel-ayakkabi").map((p) => p.id), ["/joma-slam-2501"]);
+  assert.deepEqual(inCat(cat, "padel-aksesuar").map((p) => p.id), ["/grip"]);
+});
+
 const fake = (n) => ({
   fetchedAt: "x", categories: CATEGORIES,
   products: Array.from({ length: n }, (_, i) => ({ id: `/p${i}`, categories: [CATEGORIES[i % CATEGORIES.length].id] })),
