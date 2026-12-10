@@ -42,8 +42,8 @@ sepeti kurar ve indirimli toplamı müşteriye söyler.
 - Ortak veritabanı ve birden fazla cihaz arasında eşitleme. *(Kullanıcı
   kararı: veriler tek cihazda tutulur.)*
 - Ödeme alma, fiş veya fatura kesme.
-- Stok takibi. Mağaza stoğu siteden farklı olabilir. Bu yüzden sitede
-  tükenmiş ürünler de listelenir. *(Benim kararım.)*
+- Uygulama içinde stok takibi (satınca stok düşme vb.). Stok bilgisi
+  yalnız siteden gelir (bölüm 7.5).
 - Kullanıcı hesabı, giriş, PIN.
 - Elle fiyat girme veya listede olmayan ürün ekleme.
 - Bu aşamada kordaj tarifeleri ve diğer kategoriler (bölüm 10).
@@ -55,6 +55,9 @@ Bunlar olursa uygulama çalışsa bile başarısız sayılır:
 - **Sessizce yanlış veya eski fiyat.** Ekranda fiyatların hangi tarihte
   çekildiği her zaman görünür. Fiyat çekme işi başarısız olursa önceki günün
   fiyatları kalır ve tarih eski tarih olarak görünür.
+- **Stokta olmayan ürünün listede görünmesi.** Site stoğu ile mağaza
+  stoğu aynıdır. Sitede stokta olmayan ürün uygulamada da görünmez.
+  *(Kullanıcı kararı, 10.12.2026.)*
 - **Boş uygulama.** Scraper bozuk veya eksik sonuç üretirse bu sonuç
   yayınlanmaz (bölüm 7.4).
 - **Satış sırasında sepetin kaybolması.** Uygulama kapanırsa, telefon
@@ -113,7 +116,11 @@ sekmesinde ürün sayısı rozet olarak görünür.
 - Eklemede kısa bir görsel onay olur (rozet ve sepet çubuğu güncellenir),
   çalışan dokunuşun alındığını görür. *(Benim kararım.)*
 - Başlıktaki tarih, `products.json` dosyasındaki çekim zamanıdır. Bu tarih
-  48 saatten eskiyse turuncu renkte gösterilir. *(Benim kararım.)*
+  6 saatten eskiyse turuncu renkte gösterilir. *(Benim kararım: kazıma
+  gün içinde iki saatte bir çalışır, bölüm 7.4.)*
+- Uygulama her açılışta ve arka plandan öne geldiğinde `products.json`
+  dosyasını yeniden ister. Böylece gün içinde tükenen ürün listeden düşer.
+  *(Benim kararım.)*
 
 ### 6.2 Sepet
 
@@ -267,11 +274,31 @@ durumda ürün iki kategoride de listelenir, ama tek ürün kimliği taşır.
   - Toplam ürün sayısı önceki dosyaya göre %50'den fazla düşerse.
   - Bir ürünün fiyatı okunamazsa veya 0 ise (o ürün atlanır, sayısı loga
     yazılır; atlanan oran %20'yi geçerse iş hata verir).
-- GitHub Actions iş akışı her gün 04:00 UTC'de (07:00 TR) ve elle
-  tetiklenerek çalışır. `data/products.json` değiştiyse `main`'e commit atar.
-  Pages bu push ile yeniden yayınlanır.
-- Kazıma `courtmax-padel`'deki işle aynı saatte çalışmamalı, siteye aynı
-  anda iki yük binmesin. *(Benim önerim: 04:30 UTC.)*
+- GitHub Actions iş akışı gün içinde iki saatte bir çalışır: 07:30, 09:30,
+  …, 21:30 TR (cron `30 4-18/2 * * *`, UTC). Elle de tetiklenebilir.
+  Her başarılı koşu `data/products.json` dosyasını `main`'e commit eder,
+  ürünler değişmese bile: `fetchedAt` son başarılı kontrolün zamanıdır ve
+  başlıktaki tarih ile turuncu uyarı buna dayanır. Günde en fazla sekiz
+  küçük commit olur. Pages bu push ile yeniden yayınlanır.
+  *(Benim kararım: mağazada satılan son ürün siteden düşünce uygulamadan da
+  en geç iki saat içinde düşsün.)*
+- Saat, `courtmax-padel`'in 04:00 UTC kazımasıyla çakışmaz. Siteye aynı
+  anda iki yük binmez.
+
+### 7.5 Stok
+
+- Kullanıcı kararı: site stoğu ile mağaza stoğu aynıdır. Sitede stokta
+  olmayan ürün uygulamada görünmez.
+- CourtMax, stoğu biten ürünü kategori listesinden çıkarır. Bu davranış
+  `courtmax-padel` kazıyıcısında gözlendi ve orada belgelendi
+  (`scripts/scrape-courtmax.mjs`, "Kategoriden düşmüş ama sayfası duran
+  ürünler" yorumu). Kayıtlı liste sayfalarındaki "Tükendi" sözcükleri ürün
+  kartlarında değil, sayfanın çeviri metinlerinde geçiyor.
+- Bu yüzden liste sayfasından kazımak zaten yalnız stoktaki ürünleri verir.
+  Ürün sayfalarına gitmeye gerek yoktur.
+- Ek güvence: Bir ürün kartında tükendi işareti bulunursa ürün atlanır.
+- `courtmax-padel` gibi eski kayıtları koruma mantığı **kurulmaz**. Listeden
+  düşen ürün uygulamadan da düşer.
 
 ## 8. PWA ve çevrimdışı çalışma
 
@@ -309,6 +336,9 @@ durumda ürün iki kategoride de listelenir, ama tek ürün kimliği taşır.
   bağımlılık yok).
 - Kategori kuralları: `/padel` sayfasındaki raket, top ve aksesuar ayrımı.
 - Güvenlik kapısı: 0 ürün ve %50 düşüş durumları.
+- Stok: `courtmax-padel/data/rackets.json` içinde `inStock: false` olan
+  raketler, kazınan Padel Raket listesinde bulunmamalı (bir kerelik elle
+  kontrol).
 - Sepet ve indirim hesabı: yuvarlama, indirim değişimi, adet artırma ve azaltma, ürün çıkarma.
 - Son kontrol: iPhone Safari'de ana ekrana ekleme, çevrimdışı açılış,
   uygulama kapatılıp açılınca sepetin geri gelmesi.
