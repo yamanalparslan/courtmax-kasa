@@ -11,7 +11,9 @@ name: Fiyat ve stok güncelle
 
 on:
   schedule:
-    - cron: "30 4-18/2 * * *"
+    # Asıl tetikleyici Cloudflare'deki zamanlayıcı (zamanlayici/). GitHub'ın kendi
+    # zamanlayıcısı bu hesapta 9–15 saat gecikiyor (2026-12-11); günde bir yedek.
+    - cron: "30 4 * * *"
   workflow_dispatch:
 
 permissions:

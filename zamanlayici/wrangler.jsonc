@@ -1,0 +1,19 @@
+// Fiyat ve stok güncellemesini GitHub'da başlatan zamanlayıcı (src/index.js).
+// Açık bir adresi yok; yalnız aşağıdaki saatlerde Cloudflare çalıştırır.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "courtmax-kasa-zamanlayici",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  // Cloudflare cron UTC'dir: 04:30 … 18:30 UTC = 07:30 … 21:30 Türkiye saati.
+  "triggers": {
+    "crons": ["30 4,6,8,10,12,14,16,18 * * *"]
+  },
+  // Başarısız çalışmalar Cloudflare panelindeki günlüklerde görünsün.
+  "observability": {
+    "enabled": true
+  }
+}
