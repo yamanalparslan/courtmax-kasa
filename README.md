@@ -24,6 +24,8 @@ son alınan fiyatlarla çalışır.
 
 - **Ürünler:** Kategoriye dokunun veya ürün adı ya da marka arayın. `+`
   ürünü sepete 1 adet ekler.
+- **Ayakkabı:** `+`'ya dokununca numara seçin; listede yoksa numarayı yazıp
+  **Ekle**'ye dokunun. Satılan numara satış ayrıntısında görünür.
 - **Kordaj:** Ürünler'deki Kordaj sekmesinde ücreti (tam lira) ve isterseniz
   ip/gerginlik notunu yazıp **Sepete ekle**'ye dokunun. İndirim kordaja
   uygulanmaz.

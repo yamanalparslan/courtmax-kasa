@@ -179,6 +179,17 @@ button:disabled { cursor: default; opacity: 0.4; }
     repeating-linear-gradient(0deg, transparent 0 6px, var(--court) 6px 7px),
     var(--ground);
 }
+/* Ayakkabı: listede stoktaki numaralar, sepette seçilen numara. */
+.product .sizes,
+.cart-item .size {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--court);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
 /* Not kordaj talimatı: kesilmez, tamamı okunur (en çok 60 karakter). */
 .cart-item .note {
   margin-top: 2px;
@@ -496,6 +507,50 @@ button:disabled { cursor: default; opacity: 0.4; }
 .sheet p { margin: 0 0 16px; font-size: 1.0625rem; font-weight: 600; }
 .sheet-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .sheet .close { width: 100%; margin-top: 8px; }
+
+/* ── Numara penceresi ───────────────────────────────────────────────────── */
+
+#size-picker h2 { margin: 0 0 2px; font-size: 1.125rem; line-height: 1.3; }
+#size-picker .price {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+#size-picker .hint { margin: 0 0 8px; font-size: 0.9375rem; }
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.size-grid button {
+  min-height: 56px;
+  border: 2px solid var(--court);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--court-deep);
+  font-size: 1.25rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.size-grid button:active { background: var(--court); color: var(--paper); }
+.size-form { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+.size-form label { font-size: 0.875rem; font-weight: 600; color: var(--muted); }
+.size-manual { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.size-manual input {
+  min-width: 0;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ground);
+  font-size: 1rem; /* iOS 16 px altında yakınlaştırır */
+}
+.size-manual input:focus { outline: 2px solid var(--court); outline-offset: 1px; background: var(--paper); }
+.size-manual .ghost { min-height: 48px; padding: 0 20px; }
+#size-picker .field-error { margin: 0; font-size: 0.875rem; }
 
 .toast {
   position: fixed;

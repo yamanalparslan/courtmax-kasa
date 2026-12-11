@@ -88,6 +88,19 @@
     <form method="dialog"><button class="ghost close">Kapat</button></form>
   </dialog>
 
+  <dialog id="size-picker" class="sheet" aria-labelledby="size-title">
+    <div id="size-body"></div>
+    <form id="size-form" class="size-form" novalidate>
+      <label for="size-input">Listede yok</label>
+      <div class="size-manual">
+        <input id="size-input" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="ör. 42.5" aria-describedby="size-error">
+        <button type="submit" class="ghost">Ekle</button>
+      </div>
+      <p id="size-error" class="field-error" role="alert" hidden></p>
+    </form>
+    <form method="dialog"><button class="ghost close">Vazgeç</button></form>
+  </dialog>
+
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>

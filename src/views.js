@@ -44,7 +44,7 @@ export function sizePickerHtml(product) {
     .map((s) => `<button type="button" data-action="pick-size" data-size="${e(s)}">${e(s)}</button>`)
     .join("")}</div>`
     : `<p class="hint">Numara bilgisi yok. Numarayı aşağıya yazın.</p>`;
-  return `<h2>${e(product.name)}</h2>
+  return `<h2 id="size-title">${e(product.name)}</h2>
   <p class="price">${formatTL(product.price)}</p>
   ${choose}`;
 }

@@ -1,15 +1,16 @@
 // Uygulama: durum, olaylar ve DOM. Hesap ve HTML üretimi saf modüllerde;
 // bu dosya yalnız onları birbirine ve ekrana bağlar.
 
-import { formatTL, escapeHtml, parseLira } from "./text.js";
+import { formatTL, escapeHtml, parseLira, normalizeSize } from "./text.js";
 import {
-  emptyCart, addProduct, addKordaj, setQty, removeItem, setDiscount, qtyOf, cartTotals, KORDAJ_MAX_PRICE,
+  emptyCart, addProduct, addKordaj, setQty, removeItem, setDiscount, qtyOf, qtyOfProduct, cartTotals,
+  isShoe, KORDAJ_MAX_PRICE,
 } from "./cart.js";
 import { makeSale, addSale, removeSale, summarize } from "./sales.js";
 import { loadCart, saveCart, loadSales, saveSales } from "./storage.js";
 import { loadCatalog, productsIn, searchProducts, isStale, formatFetched } from "./catalog.js";
 import {
-  productRowHtml, cartRowHtml, totalsHtml, summaryHtml, saleRowHtml, saleDetailHtml,
+  productRowHtml, cartRowHtml, totalsHtml, summaryHtml, saleRowHtml, saleDetailHtml, sizePickerHtml,
 } from "./views.js";
 
 const $ = (id) => document.getElementById(id);
@@ -26,6 +27,7 @@ const state = {
   view: "urunler",
   cart: loadCart(localStorage),
   sales: loadSales(localStorage),
+  pickingId: null, // numara penceresi açıkken o ayakkabının kimliği
 };
 
 // ── Yardımcılar ────────────────────────────────────────────────────────────
@@ -130,7 +132,7 @@ function renderProducts() {
   }
 
   const products = visibleProducts();
-  list.innerHTML = products.map((p) => productRowHtml(p, qtyOf(state.cart, p.id))).join("");
+  list.innerHTML = products.map((p) => productRowHtml(p, qtyOfProduct(state.cart, p.id))).join("");
   empty.hidden = products.length > 0;
   empty.textContent = state.query.trim() ? "Sonuç yok." : "Bu kategoride ürün yok.";
 }
@@ -141,7 +143,7 @@ function renderProductRow(id) {
   const row = btn?.closest("li");
   const product = productById(id);
   if (!row || !product) return null;
-  row.outerHTML = productRowHtml(product, qtyOf(state.cart, id));
+  row.outerHTML = productRowHtml(product, qtyOfProduct(state.cart, id));
   return $("product-list").querySelector(`button[data-action="add"][data-id="${CSS.escape(id)}"]`);
 }
 
@@ -251,15 +253,71 @@ async function deleteSale(id) {
   toast("Satış silindi");
 }
 
+function flashProductRow(id) {
+  const fresh = renderProductRow(id);
+  fresh?.classList.add("added");
+  setTimeout(() => fresh?.classList.remove("added"), 300);
+}
+
+// ── Numara penceresi ────────────────────────────────────────────────────────
+// Ayakkabının `+`'sı pencere açar; numara seçilince satır sepete girer.
+// Açılıştan ve kapanıştan sonraki GHOST_TAP_MS içinde dokunuş yok sayılır:
+// çift dokunmanın ikincisi penceredeki bir numaraya denk gelip yanlış numara
+// eklemesin. Eski önbellekli sayfada pencere yok; o açılışta ayakkabı
+// numarasız eklenir (önceki sürümün davranışı).
+
+const sizePicker = $("size-picker");
+
+function openSizePicker(product) {
+  state.pickingId = product.id;
+  $("size-body").innerHTML = sizePickerHtml(product);
+  $("size-form").reset();
+  $("size-error").textContent = "";
+  $("size-error").hidden = true;
+  sizePicker.showModal();
+  ignoreClicksUntil = performance.now() + GHOST_TAP_MS;
+}
+
+function addSized(size) {
+  const product = productById(state.pickingId);
+  if (product) setCart(addProduct(state.cart, product, size));
+  sizePicker.close();
+  if (!product) return;
+  flashProductRow(product.id);
+  toast(`${size} numara sepete eklendi`);
+}
+
+sizePicker?.addEventListener("close", () => {
+  ignoreClicksUntil = performance.now() + GHOST_TAP_MS;
+  state.pickingId = null;
+});
+
+$("size-form")?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (performance.now() < ignoreClicksUntil) return;
+  const size = normalizeSize($("size-input").value);
+  if (!size) {
+    const error = $("size-error");
+    error.textContent = "Numarayı yazın, ör. 42 ya da 42.5.";
+    error.hidden = false;
+    $("size-input").focus();
+    return;
+  }
+  addSized(size);
+});
+
 const actions = {
   add(btn) {
     const product = productById(btn.dataset.id);
     if (!product) return;
+    if (isShoe(product) && sizePicker) {
+      openSizePicker(product);
+      return;
+    }
     setCart(addProduct(state.cart, product));
-    const fresh = renderProductRow(product.id);
-    fresh?.classList.add("added");
-    setTimeout(() => fresh?.classList.remove("added"), 300);
+    flashProductRow(product.id);
   },
+  "pick-size": (btn) => addSized(btn.dataset.size),
   inc(btn) {
     setCart(setQty(state.cart, btn.dataset.id, qtyOf(state.cart, btn.dataset.id) + 1));
     renderCart();

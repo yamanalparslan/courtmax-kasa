@@ -9,7 +9,7 @@
 
 // Uygulama kodu değişen her yayında sürümü artırın: yeni service worker
 // dosyaların hepsini birden alır, eski ve yeni modüller karışmaz.
-const SHELL = "kasa-shell-v3";
+const SHELL = "kasa-shell-v4";
 const DATA = "kasa-data";
 const IMG = "kasa-img";
 const IMG_LIMIT = 400;
