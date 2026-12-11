@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { formatTL, normalizeTr, escapeHtml, parseLira } from "../src/text.js";
+import { formatTL, normalizeTr, escapeHtml, parseLira, normalizeSize } from "../src/text.js";
 
 test("formatTL", () => {
   assert.equal(formatTL(13299), "13.299 ₺");
@@ -34,4 +34,11 @@ test("parseLira: nokta ve boşluk yalnız binlik ayırıcı olarak", () => {
   for (const bad of ["12.5", "450.00", "1.2.3", ".450", "450.", "4 50", "1.20"]) {
     assert.ok(Number.isNaN(parseLira(bad)), bad);
   }
+});
+
+test("normalizeSize: iki hane, isteğe bağlı .5; virgül noktaya çevrilir", () => {
+  assert.equal(normalizeSize("42"), "42");
+  assert.equal(normalizeSize("42,5"), "42.5");
+  assert.equal(normalizeSize(" 42.5 "), "42.5");
+  for (const bad of ["4", "425", "42.3", "abc", "", undefined]) assert.equal(normalizeSize(bad), null, String(bad));
 });

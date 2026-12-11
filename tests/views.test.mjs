@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { productRowHtml, cartRowHtml, totalsHtml, saleRowHtml, saleDetailHtml } from "../src/views.js";
+import { productRowHtml, cartRowHtml, totalsHtml, saleRowHtml, saleDetailHtml, sizePickerHtml } from "../src/views.js";
 
 const p = { id: "/x", name: `Head <b>"A&B'</b>`, brand: "Head", price: 800,
   image: "https://h/buyuk/x.jpg", thumb: "https://h/thumb/x.jpg", categories: [] };
@@ -75,4 +75,37 @@ test("satış ayrıntısı: kordaj notu, eski satış aynen", () => {
   assert.ok(old.includes("Ara toplam") && !old.includes("Kordaj"));
   const bare = saleDetailHtml({ ...sale, items: [{ ...k, note: "" }] });
   assert.ok(bare.includes(">Kordaj<") && !bare.includes("Kordaj · "));
+});
+
+const shoe = { ...p, id: "/joma", name: "Joma Point", categories: ["tenis-ayakkabi"] };
+const sized = { ...shoe, id: "/joma#40.5", productId: "/joma", size: "40.5", qty: 1 };
+
+test("ürün satırı: stoktaki numaralar", () => {
+  assert.ok(productRowHtml({ ...shoe, sizes: ["40", "40.5"] }, 0).includes("Numaralar: 40 · 40.5"));
+  assert.ok(!productRowHtml(shoe, 0).includes("Numaralar"));
+  assert.ok(!productRowHtml({ ...shoe, sizes: [] }, 0).includes("Numaralar"));
+});
+
+test("sepet satırı ve satış ayrıntısı: numara", () => {
+  const row = cartRowHtml(sized);
+  assert.ok(row.includes("Numara: 40.5"));
+  assert.ok(row.includes(`aria-label="Sepetten çıkar: Joma Point 40.5 numara"`));
+  assert.ok(row.includes(`data-id="/joma#40.5"`));
+  assert.ok(!cartRowHtml({ ...shoe, qty: 1 }).includes("Numara:"));
+  const sale = { id: "s1", at: "2026-12-11T10:00:00Z", subtotal: 1600, discountPct: 0, discountAmount: 0, total: 1600,
+    items: [{ id: "/joma#40.5", name: "Joma Point", price: 800, qty: 1, size: "40.5" }, { id: "/x", name: "Top", price: 800, qty: 1 }] };
+  const d = saleDetailHtml(sale);
+  assert.ok(d.includes("Joma Point · 40.5 numara"));
+  assert.ok(d.includes(">Top<"));
+});
+
+test("numara penceresi: düğmeler, kaçışlama, numara bilgisi yoksa yalnız yazma", () => {
+  const h = sizePickerHtml({ ...shoe, name: `Joma <b>"&`, sizes: ["40", `4"<`] });
+  assert.ok(h.includes("Joma &lt;b&gt;&quot;&amp;") && !h.includes("<b>"));
+  assert.equal((h.match(/data-action="pick-size"/g) ?? []).length, 2);
+  assert.ok(h.includes(`data-size="40"`) && h.includes(`data-size="4&quot;&lt;"`));
+  assert.ok(h.includes("800 ₺") && h.includes("Numara seçin"));
+  const none = sizePickerHtml(shoe);
+  assert.ok(none.includes("Numara bilgisi yok. Numarayı aşağıya yazın."));
+  assert.ok(!none.includes("pick-size") && !none.includes("Numara seçin"));
 });

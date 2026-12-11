@@ -1,7 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseSizes, attachSizes } from "../scripts/lib/sizes.mjs";
+import { parseSizes, attachSizes, SHOE_CATEGORIES } from "../scripts/lib/sizes.mjs";
+import { SHOE_CATEGORIES as APP_SHOE_CATEGORIES } from "../src/cart.js";
+
+test("ayakkabı kategorileri uygulamayla aynı", () => {
+  assert.deepEqual(SHOE_CATEGORIES, APP_SHOE_CATEGORIES);
+});
 
 const fixture = (n) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), "utf8");
 

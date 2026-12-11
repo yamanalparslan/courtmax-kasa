@@ -18,15 +18,34 @@ export function emptyCart() {
   return { version: 1, discountPct: 0, items: [] };
 }
 
-export function addProduct(cart, product) {
-  if (cart.items.some((i) => i.id === product.id)) {
+/** Numara seçtirilen kategoriler. scripts/lib/sizes.mjs'teki listeyle aynı (test eder). */
+export const SHOE_CATEGORIES = ["padel-ayakkabi", "tenis-ayakkabi"];
+
+export const isShoe = (product) => product.categories?.some((c) => SHOE_CATEGORIES.includes(c)) ?? false;
+
+/**
+ * Ürünü sepete ekler; satır zaten varsa adedi 1 artar. Ayakkabıda `size`
+ * verilir: her numara ayrı satır, kimliği "<ürün kimliği>#<numara>".
+ * Böylece adet ve silme işlevleri satır kimliğiyle değişmeden çalışır.
+ */
+export function addProduct(cart, product, size) {
+  const lineId = size ? `${product.id}#${size}` : product.id;
+  if (cart.items.some((i) => i.id === lineId)) {
     return {
       ...cart,
-      items: cart.items.map((i) => (i.id === product.id ? { ...i, qty: clampQty(i.qty + 1) } : i)),
+      items: cart.items.map((i) => (i.id === lineId ? { ...i, qty: clampQty(i.qty + 1) } : i)),
     };
   }
   const { id, name, brand, price, image, thumb } = product;
-  return { ...cart, items: [...cart.items, { id, name, brand, price, image, thumb, qty: 1 }] };
+  const line = size
+    ? { id: lineId, productId: id, size, name, brand, price, image, thumb, qty: 1 }
+    : { id, name, brand, price, image, thumb, qty: 1 };
+  return { ...cart, items: [...cart.items, line] };
+}
+
+/** Ürünün sepetteki toplam adedi (ayakkabıda tüm numaralar; numarasız eski satırlar dahil). */
+export function qtyOfProduct(cart, productId) {
+  return cart.items.filter((i) => (i.productId ?? i.id) === productId).reduce((n, i) => n + i.qty, 0);
 }
 
 export const isKordaj = (item) => item.kind === "kordaj";

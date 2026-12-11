@@ -36,6 +36,15 @@ export function escapeHtml(s) {
  * " 1200 ₺ ". Nokta ve boşluk yalnız üçlü binlik gruplarda kabul edilir;
  * "450.00", "12.5" ya da "12,5" gibi kuruşlu yazım tam lira değildir: NaN.
  */
+/**
+ * Elle yazılan ayakkabı numarası: iki hane, isteğe bağlı ".5" ("42", "42,5",
+ * " 42.5 "). Sitedeki gibi noktalı döner; geçersizse null.
+ */
+export function normalizeSize(text) {
+  const s = String(text ?? "").trim().replace(",", ".");
+  return /^\d{2}(\.5)?$/.test(s) ? s : null;
+}
+
 export function parseLira(text) {
   const s = String(text ?? "").replace("₺", "").trim();
   if (/^\d+$/.test(s)) return Number(s);

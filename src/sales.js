@@ -4,10 +4,11 @@ import { cartTotals, isKordaj } from "./cart.js";
 
 // Yalnız ayrıntı ekranının gösterdikleri. Fotoğraf adresleri saklanırsa
 // binlerce satışta localStorage kotası doluyor.
+// Ayakkabı satırında satılan numara da saklanır; numarasız ürün eskisi gibi.
 const saleItem = (i) =>
   isKordaj(i)
     ? { id: i.id, kind: i.kind, name: i.name, note: i.note, price: i.price, qty: i.qty }
-    : { id: i.id, name: i.name, price: i.price, qty: i.qty };
+    : { id: i.id, name: i.name, price: i.price, qty: i.qty, ...(i.size ? { size: i.size } : {}) };
 
 export function makeSale(cart, now, id) {
   if (cart.items.length === 0) throw new Error("Sepet boş");

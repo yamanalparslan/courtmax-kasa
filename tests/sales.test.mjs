@@ -46,3 +46,13 @@ test("kordaj satış kaydında notuyla; kordajTotal alanı", () => {
   assert.equal(s.discountAmount, 100);
   assert.equal(s.total, 1350);
 });
+
+test("satış kaydında ayakkabı numarası; numarasız ürün eskisi gibi", () => {
+  const shoe = { ...P("/joma", 3899), categories: ["tenis-ayakkabi"] };
+  const c = addProduct(addProduct(emptyCart(), shoe, "40.5"), P("/ball", 800));
+  const s = makeSale(c, new Date("2026-12-11T10:00:00Z"), "s9");
+  assert.deepEqual(s.items, [
+    { id: "/joma#40.5", name: "/joma", price: 3899, qty: 1, size: "40.5" },
+    { id: "/ball", name: "/ball", price: 800, qty: 1 },
+  ]);
+});

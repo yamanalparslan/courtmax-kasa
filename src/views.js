@@ -14,19 +14,39 @@ function thumbHtml(item) {
   return `<img class="thumb" src="${e(item.thumb || item.image)}" data-fallback="${e(item.image)}" crossorigin="anonymous" loading="lazy" decoding="async" alt="" width="64" height="64">`;
 }
 
+const sizesLine = (product) =>
+  product.sizes?.length ? `\n    <div class="sizes">Numaralar: ${product.sizes.map(e).join(" · ")}</div>` : "";
+
 export function productRowHtml(product, qty) {
   const badge = qty > 0 ? `<span class="badge" aria-label="Sepette ${qty} adet">(${qty})</span>` : "";
   return `<li class="product${qty > 0 ? " in-cart" : ""}">
   ${thumbHtml(product)}
   <div class="info">
     <div class="name">${e(product.name)}</div>
-    <div class="brand">${e(product.brand)}</div>
+    <div class="brand">${e(product.brand)}</div>${sizesLine(product)}
   </div>
   <div class="buy">
     <span class="price">${formatTL(product.price)}</span>${badge}
     <button type="button" class="add" data-action="add" data-id="${e(product.id)}" aria-label="Sepete ekle: ${e(product.name)}">+</button>
   </div>
 </li>`;
+}
+
+/**
+ * Numara penceresinin üst kısmı. Elle numara formu index.html'de sabit;
+ * numara bilgisi yoksa (sayfa hiç okunamadı) yalnız o form kullanılır.
+ */
+export function sizePickerHtml(product) {
+  const sizes = product.sizes ?? [];
+  const choose = sizes.length
+    ? `<p class="hint">Numara seçin</p>
+  <div class="size-grid">${sizes
+    .map((s) => `<button type="button" data-action="pick-size" data-size="${e(s)}">${e(s)}</button>`)
+    .join("")}</div>`
+    : `<p class="hint">Numara bilgisi yok. Numarayı aşağıya yazın.</p>`;
+  return `<h2>${e(product.name)}</h2>
+  <p class="price">${formatTL(product.price)}</p>
+  ${choose}`;
 }
 
 const lineText = (i) =>
@@ -38,10 +58,12 @@ export function cartRowHtml(item) {
   // Kordajın fotoğrafı yok; yerinde raket teli deseni (CSS) duruyor.
   const thumb = kordaj ? `<span class="thumb strings" aria-hidden="true"></span>` : thumbHtml(item);
   const note = kordaj && item.note ? `\n    <div class="note">${e(item.note)}</div>` : "";
+  const size = item.size ? `\n    <div class="size">Numara: ${e(item.size)}</div>` : "";
+  const label = item.size ? `${item.name} ${item.size} numara` : item.name;
   return `<li class="cart-item${kordaj ? " kordaj" : ""}">
   ${thumb}
   <div class="info">
-    <div class="name">${e(item.name)}</div>${note}
+    <div class="name">${e(item.name)}</div>${note}${size}
     <div class="line">${lineText(item)}</div>
   </div>
   <div class="qty">
@@ -49,7 +71,7 @@ export function cartRowHtml(item) {
     <span class="n">${item.qty}</span>
     <button type="button" data-action="inc" data-id="${id}" aria-label="Artır"${item.qty >= MAX_QTY ? " disabled" : ""}>+</button>
   </div>
-  <button type="button" class="remove" data-action="remove" data-id="${id}" aria-label="Sepetten çıkar: ${e(item.name)}">✕</button>
+  <button type="button" class="remove" data-action="remove" data-id="${id}" aria-label="Sepetten çıkar: ${e(label)}">✕</button>
 </li>`;
 }
 
@@ -95,7 +117,11 @@ export function saleRowHtml(sale) {
 }
 
 export function saleDetailHtml(sale) {
-  const label = (i) => (isKordaj(i) && i.note ? `${i.name} · ${i.note}` : i.name);
+  const label = (i) => {
+    if (isKordaj(i) && i.note) return `${i.name} · ${i.note}`;
+    if (i.size) return `${i.name} · ${i.size} numara`;
+    return i.name;
+  };
   const items = sale.items
     .map((i) => `<li><span class="name">${e(label(i))}</span><span>${lineText(i)}</span></li>`)
     .join("");

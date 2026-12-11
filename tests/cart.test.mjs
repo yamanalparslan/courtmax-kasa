@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   emptyCart, addProduct, setQty, removeItem, setDiscount, qtyOf, cartTotals, addKordaj, isKordaj, KORDAJ_MAX_PRICE,
+  isShoe, qtyOfProduct,
 } from "../src/cart.js";
 
 const P = (id, price) => ({ id, name: id, brand: "B", price, image: "i", thumb: "t", categories: [] });
@@ -70,4 +71,36 @@ test("yalnız kordaj kalınca indirim 0", () => {
   assert.equal(t.discountPct, 0);
   assert.equal(t.discountAmount, 0);
   assert.equal(t.total, 300);
+});
+
+const shoe = { ...P("/joma", 3899), categories: ["tenis-ayakkabi"] };
+
+test("ayakkabı: her numara ayrı satır, aynı numara adedi artırır", () => {
+  let c = addProduct(emptyCart(), shoe, "40.5");
+  c = addProduct(c, shoe, "40.5");
+  c = addProduct(c, shoe, "41");
+  assert.deepEqual(
+    c.items.map(({ id, productId, size, qty }) => ({ id, productId, size, qty })),
+    [
+      { id: "/joma#40.5", productId: "/joma", size: "40.5", qty: 2 },
+      { id: "/joma#41", productId: "/joma", size: "41", qty: 1 },
+    ],
+  );
+  assert.equal(c.items[0].price, 3899);
+  assert.equal(qtyOfProduct(c, "/joma"), 3);
+  // Önceki sürümün numarasız satırı da sayılır.
+  const legacy = addProduct(c, shoe);
+  assert.equal(legacy.items.at(-1).id, "/joma");
+  assert.ok(!("size" in legacy.items.at(-1)));
+  assert.equal(qtyOfProduct(legacy, "/joma"), 4);
+  assert.equal(qtyOfProduct(legacy, "/yok"), 0);
+  // Satır kimliğiyle adet ve silme çalışır.
+  assert.equal(qtyOf(setQty(c, "/joma#40.5", 5), "/joma#40.5"), 5);
+  assert.deepEqual(removeItem(c, "/joma#41").items.map((i) => i.id), ["/joma#40.5"]);
+});
+
+test("isShoe: yalnız ayakkabı kategorileri", () => {
+  assert.ok(isShoe(shoe));
+  assert.ok(isShoe({ ...shoe, categories: ["padel-aksesuar", "padel-ayakkabi"] }));
+  assert.ok(!isShoe(head));
 });
