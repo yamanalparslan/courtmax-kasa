@@ -6,9 +6,12 @@
  * kodu `courtmax-padel/scripts/scrape-courtmax.mjs`'ten alındı; oradaki
  * gözlemler (Chrome 152+ kapanmıyor, bazen boş DOM veriyor) burada da geçerli.
  *
- * Ürün sayfalarına gidilmiyor: ad, marka, fiyat ve fotoğraf kartta var.
- * CourtMax stoğu biten ürünü listeden çıkardığı için listede olan ürün
- * stokta demek (tasarım 7.5).
+ * Ad, marka, fiyat ve fotoğraf karttan gelir. CourtMax stoğu biten ürünü
+ * listeden çıkardığı için listede olan ürün stokta demek (tasarım 7.5).
+ *
+ * Yalnız ayakkabıların ürün sayfasına da gidilir: stoktaki numaralar orada
+ * (düz HTML, Chrome gerekmez; scripts/lib/sizes.mjs). Bir sayfa okunamazsa
+ * o ayakkabının önceki numaraları kalır; numaralar kazımayı hiç durdurmaz.
  *
  * Kötü kazımada (boş kategori, yarıdan fazla düşüş, fiyatsız kart oranı)
  * dosyaya dokunulmaz ve süreç 1 ile çıkar; dünkü dosya yayında kalır.
@@ -24,6 +27,7 @@ import path from "node:path";
 
 import { parseCards } from "./lib/parse.mjs";
 import { SOURCES, CATEGORIES, buildCatalog, checkGate } from "./lib/catalog.mjs";
+import { SHOE_CATEGORIES, parseSizes, attachSizes } from "./lib/sizes.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT_FILE = path.join(ROOT, "data", "products.json");
@@ -149,6 +153,23 @@ async function collect(basePath) {
   return cards;
 }
 
+/** Ayakkabı sayfalarını sırayla çeker. Okunamayan sayfa: `null`. */
+async function fetchSizes(products) {
+  const fetched = new Map();
+  for (const p of products) {
+    try {
+      const res = await fetch(`${ORIGIN}${p.id}`, {
+        headers: { "User-Agent": "Mozilla/5.0" },
+        signal: AbortSignal.timeout(20_000),
+      });
+      fetched.set(p.id, res.ok ? parseSizes(await res.text()) : null);
+    } catch {
+      fetched.set(p.id, null);
+    }
+  }
+  return fetched;
+}
+
 async function readPrevious() {
   try {
     return JSON.parse(await readFile(OUT_FILE, "utf8"));
@@ -164,8 +185,17 @@ async function main() {
     pages[p] = await collect(p);
   }
 
-  const next = buildCatalog(pages, new Date().toISOString());
-  const gate = checkGate(await readPrevious(), next, counts);
+  const previous = await readPrevious();
+  const built = buildCatalog(pages, new Date().toISOString());
+  const shoes = built.products.filter((p) => p.categories.some((c) => SHOE_CATEGORIES.includes(c)));
+  console.log(`${shoes.length} ayakkabının numaraları okunuyor…`);
+  const fetched = await fetchSizes(shoes);
+  const next = attachSizes(built, fetched, previous);
+  const read = shoes.filter((p) => fetched.get(p.id) !== null).length;
+  const kept = shoes.filter((p) => fetched.get(p.id) === null && next.products.find((x) => x.id === p.id)?.sizes).length;
+  console.log(`Numaralar: ${read}/${shoes.length} ayakkabı sayfası okundu, ${kept} önceki veriden.`);
+
+  const gate = checkGate(previous, next, counts);
 
   for (const { id, name } of CATEGORIES) {
     console.log(`${name}: ${next.products.filter((x) => x.categories.includes(id)).length} ürün`);
