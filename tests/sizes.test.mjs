@@ -28,7 +28,7 @@ test("parseSizes: model yoksa null, stokta numara yoksa boş", () => {
 test("attachSizes: çekilen numara yazılır, çekilemeyen önceki veriden kalır", () => {
   const product = (id, cat) => ({ id, name: id, brand: "B", price: 100, image: "", thumb: "", categories: [cat] });
   const catalog = {
-    fetchedAt: "t",
+    fetchedAt: "2026-12-11T10:00:00.000Z",
     categories: [],
     products: [
       product("/a", "padel-ayakkabi"),
@@ -45,7 +45,7 @@ test("attachSizes: çekilen numara yazılır, çekilemeyen önceki veriden kalı
   ]);
   const previous = {
     products: [
-      { ...product("/b", "tenis-ayakkabi"), sizes: ["39"] },
+      { ...product("/b", "tenis-ayakkabi"), sizes: ["39"], sizesAt: "2026-12-11T00:00:00.000Z" },
       { ...product("/c", "tenis-ayakkabi"), sizes: ["44"] },
       product("/r", "padel-raket"),
     ],
@@ -54,11 +54,32 @@ test("attachSizes: çekilen numara yazılır, çekilemeyen önceki veriden kalı
   const out = attachSizes(catalog, fetched, previous);
   const by = (id) => out.products.find((p) => p.id === id);
   assert.deepEqual(by("/a").sizes, ["41"]);
+  assert.equal(by("/a").sizesAt, "2026-12-11T10:00:00.000Z", "okunduğu an");
   assert.deepEqual(by("/b").sizes, ["39"]);
+  assert.equal(by("/b").sizesAt, "2026-12-11T00:00:00.000Z", "önceki okuma anı korunur");
   assert.ok(!("sizes" in by("/c")), "stokta numara yoksa alan yok");
   assert.ok(!("sizes" in by("/r")), "ayakkabı değilse alan yok");
   assert.deepEqual(catalog, before, "girdi değişmez");
 
   // İlk çalışma: önceki veri yok.
   assert.ok(!("sizes" in attachSizes(catalog, fetched, null).products.find((p) => p.id === "/b")));
+});
+
+test("attachSizes: 24 saatten eski numara silinir, sitede yokmuş gibi davranılır", () => {
+  const shoe = (id, extra = {}) => ({ id, name: id, brand: "B", price: 100, image: "", thumb: "", categories: ["tenis-ayakkabi"], ...extra });
+  const catalog = { fetchedAt: "2026-12-11T10:00:00.000Z", categories: [], products: [shoe("/d"), shoe("/e"), shoe("/f")] };
+  const fetched = new Map([["/d", null], ["/e", null], ["/f", null]]);
+  const previous = {
+    products: [
+      shoe("/d", { sizes: ["42"], sizesAt: "2026-12-10T09:00:00.000Z" }), // 25 saat önce
+      shoe("/e", { sizes: ["43"] }), // okuma anı yok
+      shoe("/f", { sizes: ["44"], sizesAt: "2026-12-10T10:30:00.000Z" }), // 23,5 saat önce
+    ],
+  };
+  const out = attachSizes(catalog, fetched, previous);
+  const by = (id) => out.products.find((p) => p.id === id);
+  for (const id of ["/d", "/e"]) {
+    assert.ok(!("sizes" in by(id)) && !("sizesAt" in by(id)), id);
+  }
+  assert.deepEqual(by("/f").sizes, ["44"]);
 });

@@ -32,11 +32,6 @@ export function escapeHtml(s) {
 }
 
 /**
- * Çalışanın yazdığı ücreti tam liraya çevirir: "450", "1.200", "1 200",
- * " 1200 ₺ ". Nokta ve boşluk yalnız üçlü binlik gruplarda kabul edilir;
- * "450.00", "12.5" ya da "12,5" gibi kuruşlu yazım tam lira değildir: NaN.
- */
-/**
  * Elle yazılan ayakkabı numarası: iki hane, isteğe bağlı ".5" ("42", "42,5",
  * " 42.5 "). Sitedeki gibi noktalı döner; geçersizse null.
  */
@@ -45,6 +40,11 @@ export function normalizeSize(text) {
   return /^\d{2}(\.5)?$/.test(s) ? s : null;
 }
 
+/**
+ * Çalışanın yazdığı ücreti tam liraya çevirir: "450", "1.200", "1 200",
+ * " 1200 ₺ ". Nokta ve boşluk yalnız üçlü binlik gruplarda kabul edilir;
+ * "450.00", "12.5" ya da "12,5" gibi kuruşlu yazım tam lira değildir: NaN.
+ */
 export function parseLira(text) {
   const s = String(text ?? "").replace("₺", "").trim();
   if (/^\d+$/.test(s)) return Number(s);

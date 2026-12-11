@@ -55,19 +55,27 @@ export function parseSizes(html) {
 
 const isShoe = (product) => product.categories.some((c) => SHOE_CATEGORIES.includes(c));
 
+/** Okunamayan sayfada önceki numaralar en çok bu kadar eski olabilir. */
+export const SIZES_MAX_AGE_MS = 24 * 60 * 60 * 1000;
+
 /**
- * Ayakkabılara `sizes` alanını yazar. `fetched` ürün kimliğinden numaralara;
- * `null` ya da eksik = o sayfa okunamadı, önceki çalışmanın numaraları kalır.
- * Boş liste yazılmaz. Girdi değişmez.
+ * Ayakkabılara `sizes` ve okunduğu anı (`sizesAt`, katalogun `fetchedAt`'i)
+ * yazar. `fetched` ürün kimliğinden numaralara; `null` ya da eksik = o sayfa
+ * okunamadı, önceki çalışmanın numaraları 24 saate kadar kalır. Daha eskiyse
+ * (site uzun süre engellerse) silinir: çalışan eski numarayı güncel sanmasın,
+ * numarayı yazarak eklesin. Boş liste yazılmaz. Girdi değişmez.
  */
 export function attachSizes(catalog, fetched, previous) {
-  const previousSizes = new Map((previous?.products ?? []).map((p) => [p.id, p.sizes]));
+  const now = Date.parse(catalog.fetchedAt);
+  const before = new Map((previous?.products ?? []).map((p) => [p.id, p]));
   const products = catalog.products.map((product) => {
-    const { sizes: _old, ...rest } = product;
+    const { sizes: _old, sizesAt: _oldAt, ...rest } = product;
     if (!isShoe(product)) return rest;
     const got = fetched.get(product.id);
-    const sizes = Array.isArray(got) ? got : previousSizes.get(product.id);
-    return Array.isArray(sizes) && sizes.length > 0 ? { ...rest, sizes: [...sizes] } : rest;
+    if (Array.isArray(got)) return got.length > 0 ? { ...rest, sizes: [...got], sizesAt: catalog.fetchedAt } : rest;
+    const prev = before.get(product.id);
+    const fresh = prev?.sizes?.length > 0 && now - Date.parse(prev.sizesAt) < SIZES_MAX_AGE_MS;
+    return fresh ? { ...rest, sizes: [...prev.sizes], sizesAt: prev.sizesAt } : rest;
   });
   return { ...catalog, products };
 }

@@ -27,7 +27,7 @@ const state = {
   view: "urunler",
   cart: loadCart(localStorage),
   sales: loadSales(localStorage),
-  pickingId: null, // numara penceresi açıkken o ayakkabının kimliği
+  picking: null, // numara penceresi açıkken o ayakkabı (açıldığı andaki haliyle)
 };
 
 // ── Yardımcılar ────────────────────────────────────────────────────────────
@@ -261,35 +261,43 @@ function flashProductRow(id) {
 
 // ── Numara penceresi ────────────────────────────────────────────────────────
 // Ayakkabının `+`'sı pencere açar; numara seçilince satır sepete girer.
-// Açılıştan ve kapanıştan sonraki GHOST_TAP_MS içinde dokunuş yok sayılır:
-// çift dokunmanın ikincisi penceredeki bir numaraya denk gelip yanlış numara
-// eklemesin. Eski önbellekli sayfada pencere yok; o açılışta ayakkabı
-// numarasız eklenir (önceki sürümün davranışı).
+// Açılıştan sonraki GHOST_TAP_MS içinde pencerenin hiçbir yeri dokunuş almaz
+// ("arming" sınıfı): çift dokunmanın ikincisi bir numaraya, Vazgeç'e ya da
+// numara kutusuna denk gelip yanlış numara eklemesin, pencereyi kapatmasın.
+// Kapanıştan sonra da aynı süre sayfadaki dokunuşlar yok sayılır.
+// Ürün, pencere açılırken saklanır: bu arada katalog yenilenip ayakkabı
+// listeden düşse de seçilen numara eklenir, fiyat pencerede görülen fiyattır.
+// Eski önbellekli sayfada pencere yok; o açılışta ayakkabı numarasız eklenir
+// (önceki sürümün davranışı).
 
 const sizePicker = $("size-picker");
+let armTimer;
 
 function openSizePicker(product) {
-  state.pickingId = product.id;
+  state.picking = product;
   $("size-body").innerHTML = sizePickerHtml(product);
   $("size-form").reset();
   $("size-error").textContent = "";
   $("size-error").hidden = true;
+  sizePicker.classList.add("arming");
+  clearTimeout(armTimer);
+  armTimer = setTimeout(() => sizePicker.classList.remove("arming"), GHOST_TAP_MS);
   sizePicker.showModal();
   ignoreClicksUntil = performance.now() + GHOST_TAP_MS;
 }
 
 function addSized(size) {
-  const product = productById(state.pickingId);
-  if (product) setCart(addProduct(state.cart, product, size));
+  const product = state.picking;
   sizePicker.close();
   if (!product) return;
+  setCart(addProduct(state.cart, product, size));
   flashProductRow(product.id);
   toast(`${size} numara sepete eklendi`);
 }
 
 sizePicker?.addEventListener("close", () => {
   ignoreClicksUntil = performance.now() + GHOST_TAP_MS;
-  state.pickingId = null;
+  state.picking = null;
 });
 
 $("size-form")?.addEventListener("submit", (event) => {
