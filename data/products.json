@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T11:11:46.831Z",
+  "fetchedAt": "2026-12-17T12:32:52.509Z",
   "categories": [
     {
       "id": "padel-raket",
@@ -522,7 +522,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/asics-gel-dedicate-8-siyah-erkek-padel-ayakkabisi",
@@ -538,7 +538,7 @@
         "40",
         "40.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/nike-zoom-vapor-12-hypersmash-yesil-erkek-tenis-padel-ayakkabisi",
@@ -554,7 +554,7 @@
       "sizes": [
         "42.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/asics-gel-challenger-15-mavi-kadin-padel-ayakkabisi",
@@ -570,7 +570,7 @@
       "sizes": [
         "38"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-erkek-padel-ayakkabisi",
@@ -585,7 +585,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2508-sari-erkek-padel-ayakkabisi",
@@ -600,7 +600,7 @@
       "sizes": [
         "40.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2517-mavi-erkek-padel-ayakkabisi",
@@ -615,7 +615,7 @@
       "sizes": [
         "40"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-turuncu-erkek-padel-ayakkabisi",
@@ -630,7 +630,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2502-beyaz-yesil-erkek-padel-ayakkabisi",
@@ -646,7 +646,7 @@
         "40.5",
         "45"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/joma-slam-men-2512-beyaz-siyah-erkek-padel-ayakkabisi",
@@ -661,7 +661,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/wilson-3lu-padel-topu",
@@ -1007,12 +1007,34 @@
       ]
     },
     {
+      "id": "/babolat-pure-drive-11th-gen-300-gr-performans-yetiskin-tenis-raketi-grip-l2-27",
+      "name": "Babolat Pure Drive 11th Gen 300 gr Performans Yetişkin Tenis Raketi (Grip L2 / 27",
+      "brand": "Babolat",
+      "price": 18599,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--eb51e2.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-babolat-pure--eb51e2.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-pure-drive-junior-25-gen11-performans-cocuk-tenis-raketi-grip-l00025",
+      "name": "Babolat Pure Drive Junior 25 Gen11 Performans Çocuk Tenis Raketi (Grip L000/25",
+      "brand": "Babolat",
+      "price": 8599,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/cocuk-tenis-raketi-babolat-pure-drive--612-40.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/cocuk-tenis-raketi-babolat-pure-drive--612-40.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
       "id": "/dunlop-tristorm-elite-100-270-gr-yetiskin-tenis-raketi-27grip-l1",
       "name": "Dunlop Tristorm Elite 100 270 Gr Yetişkin Tenis Raketi (27",
       "brand": "Dunlop",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--43-a10.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/yetiskin-tenis-raketi-dunlop-tristorm--43-a10.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--43-a10.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--43-a10.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1022,8 +1044,19 @@
       "name": "Dunlop Tristorm Elite 100 270 Gr Yetişkin Tenis Raketi (27",
       "brand": "Dunlop",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--51b0ac.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/yetiskin-tenis-raketi-dunlop-tristorm--51b0ac.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--51b0ac.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--51b0ac.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-boost-drive-white-260gr-yetiskin-tenis-raketi-27grip-l1",
+      "name": "Babolat Boost Drive White 260gr Yetişkin Tenis Raketi (27",
+      "brand": "Babolat",
+      "price": 8299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-dr-60d567.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-dr-60d567.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1051,12 +1084,45 @@
       ]
     },
     {
+      "id": "/babolat-pure-drive-junior-26-gen11-performans-cocuk-tenis-raketi-grip-l0026",
+      "name": "Babolat Pure Drive Junior 26 Gen11 Performans Çocuk Tenis Raketi (Grip L00/26",
+      "brand": "Babolat",
+      "price": 8599,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-pure-drive--a4dac3.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-pure-drive--a4dac3.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-drive-junior-25-red-cocuk-tenis-raketi-grip-l00025",
+      "name": "Babolat Drive Junior 25 Red Çocuk Tenis Raketi (Grip L000/25",
+      "brand": "Babolat",
+      "price": 6299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-drive-junio-f7c2f2.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-drive-junio-f7c2f2.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
       "id": "/babolat-b-fly-21-cocuk-tenis-raketi-21grip-l00",
       "name": "Babolat B-Fly 21 Çocuk Tenis Raketi (21",
       "brand": "Babolat",
       "price": 2399,
       "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-b-fly-21-co-3d4f-4.jpg",
       "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-b-fly-21-co-3d4f-4.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-pure-drive-junior-26-gen11-light-blue-performans-cocuk-tenis-raketi-grip-l0026",
+      "name": "Babolat Pure Drive Junior 26 Gen11 Light Blue Performans Çocuk Tenis Raketi (Grip L00/26",
+      "brand": "Babolat",
+      "price": 8599,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-pure-drive--25-458.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-pure-drive--25-458.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1084,12 +1150,45 @@
       ]
     },
     {
+      "id": "/babolat-boost-aero-pink-260gr-yetiskin-tenis-raketi-27grip-l12",
+      "name": "Babolat Boost Aero Pink 260gr Yetişkin Tenis Raketi (27",
+      "brand": "Babolat",
+      "price": 8299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae--bcbd.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae--bcbd.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-boost-aero-260gr-yetiskin-tenis-raketi-27grip-l01",
+      "name": "Babolat Boost Aero 260gr Yetişkin Tenis Raketi (27",
+      "brand": "Babolat",
+      "price": 8299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-568499.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-568499.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
       "id": "/babolat-boost-aero-260gr-yetiskin-tenis-raketi-27grip-l12",
       "name": "Babolat Boost Aero 260gr Yetişkin Tenis Raketi (27",
       "brand": "Babolat",
       "price": 8299,
       "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
       "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-5aac5.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-boost-aero-260gr-yetiskin-tenis-raketi-27grip-l21",
+      "name": "Babolat Boost Aero 260gr Yetişkin Tenis Raketi (27",
+      "brand": "Babolat",
+      "price": 8299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-56141.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-boost-ae-56141.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1161,12 +1260,23 @@
       ]
     },
     {
+      "id": "/babolat-pure-aero-lite-gen9-270-gr-yetiskin-performans-tenis-raketi-27grip-l0",
+      "name": "Babolat Pure Aero Lite Gen9 270 gr Yetişkin Performans Tenis Raketi (27",
+      "brand": "Babolat",
+      "price": 17999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e2e-4d.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-babolat-pure--e2e-4d.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
       "id": "/babolat-pure-aero-lite-gen9-270-gr-yetiskin-performans-tenis-raketi-27grip-l1",
       "name": "Babolat Pure Aero Lite Gen9 270 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Babolat",
-      "price": 16999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
+      "price": 17999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-babolat-pure--e383a.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1176,8 +1286,8 @@
       "name": "Babolat Carlitos Junior 21 Çocuk Tenis Raketi (21",
       "brand": "Babolat",
       "price": 3399,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-carlitos-ju-83800c.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-carlitos-ju-83800c.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/cocuk-tenis-raketi-babolat-carlitos-ju-83800c.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/cocuk-tenis-raketi-babolat-carlitos-ju-83800c.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1187,8 +1297,8 @@
       "name": "Babolat Pure Aero Team Gen9 285 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Babolat",
       "price": 17999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--da29e.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--da29e.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--da29e.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-babolat-pure--da29e.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1198,8 +1308,8 @@
       "name": "Head Speed Tour 2026 305 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Head",
       "price": 20500,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1209,8 +1319,8 @@
       "name": "Wilson Blade 98 16X19 V10 305 gr Performans Yetişkin Raketi (27",
       "brand": "Wilson",
       "price": 19990,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-wilson-blade--685eca.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1264,8 +1374,19 @@
       "name": "Head Speed Pro 310 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Head",
       "price": 16500,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-pr-a-40e7.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-drive-junior-25-cocuk-tenis-raketi-grip-l00025",
+      "name": "Babolat Drive Junior 25 Çocuk Tenis Raketi (Grip L000/25",
+      "brand": "Babolat",
+      "price": 6299,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-drive-junio-d-ac09.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-drive-junio-d-ac09.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1275,8 +1396,8 @@
       "name": "Wilson Blade 101 Team V10 275 gr Yetişkin Tenis Raketi (27",
       "brand": "Wilson",
       "price": 13890,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-blade--ef3c4.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1286,8 +1407,8 @@
       "name": "Dunlop Tristorm Elite 100 270 Gr Yetişkin Tenis Raketi (27",
       "brand": "Dunlop",
       "price": 4999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-dunlop-tristorm--4a00-9.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1297,8 +1418,8 @@
       "name": "Babolat Aero Junior 25 Çocuk Tenis Raketi (25/Grip L000)",
       "brand": "Babolat",
       "price": 5999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior--38743.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1726,7 +1847,7 @@
         "39",
         "40"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/asics-gel-resolution-x-erkek-siyah-yesil-tenis-ayakkabisi",
@@ -1741,7 +1862,7 @@
       "sizes": [
         "44"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/asics-gel-dedicate-8-erkek-yesil-tenis-ayakkabisi",
@@ -1756,7 +1877,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/asics-gel-dedicate-8-kadin-lacivert-tenis-ayakkabisi",
@@ -1771,7 +1892,7 @@
       "sizes": [
         "35.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-beyaz-volt-cocuk-tenis-ayakkabisi",
@@ -1787,7 +1908,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/nike-vapor-lite-3-hc-beyaz-kadin-tenis-ayakkabisi",
@@ -1805,7 +1926,7 @@
         "38.5",
         "40"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-siyah-lame-cocuk-tenis-ayakkabisi",
@@ -1821,7 +1942,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-17T11:11:46.831Z"
+      "sizesAt": "2026-12-17T12:32:52.509Z"
     }
   ]
 }
