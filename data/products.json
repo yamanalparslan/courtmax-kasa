@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T06:33:18.600Z",
+  "fetchedAt": "2026-12-19T08:33:05.629Z",
   "categories": [
     {
       "id": "padel-raket",
@@ -522,7 +522,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/asics-gel-dedicate-8-siyah-erkek-padel-ayakkabisi",
@@ -538,7 +538,7 @@
         "40",
         "40.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/nike-zoom-vapor-12-hypersmash-yesil-erkek-tenis-padel-ayakkabisi",
@@ -554,7 +554,7 @@
       "sizes": [
         "42.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/asics-gel-challenger-15-mavi-kadin-padel-ayakkabisi",
@@ -570,7 +570,7 @@
       "sizes": [
         "38"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-erkek-padel-ayakkabisi",
@@ -585,7 +585,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2508-sari-erkek-padel-ayakkabisi",
@@ -600,7 +600,7 @@
       "sizes": [
         "40.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2517-mavi-erkek-padel-ayakkabisi",
@@ -615,7 +615,7 @@
       "sizes": [
         "40"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-turuncu-erkek-padel-ayakkabisi",
@@ -630,7 +630,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2502-beyaz-yesil-erkek-padel-ayakkabisi",
@@ -646,7 +646,7 @@
         "40.5",
         "45"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/joma-slam-men-2512-beyaz-siyah-erkek-padel-ayakkabisi",
@@ -661,7 +661,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/wilson-3lu-padel-topu",
@@ -1315,12 +1315,56 @@
       ]
     },
     {
+      "id": "/babolat-evoke-tour-105-275-gr-yetiskin-tenis-raketi-27-grip-l11",
+      "name": "Babolat Evoke Tour 105 275 Gr Yetişkin Tenis Raketi (27/ Grip L1)",
+      "brand": "Babolat",
+      "price": 5999,
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-to--3bba1.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/yetiskin-tenis-raketi-babolat-evoke-to--3bba1.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-evoke-tour-105-275-gr-yetiskin-tenis-raketi-27-grip-l21",
+      "name": "Babolat Evoke Tour 105 275 Gr Yetişkin Tenis Raketi (27/ Grip L2)",
+      "brand": "Babolat",
+      "price": 5999,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-to-4db442.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-to-4db442.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-evoke-team-102-270-gr-yetiskin-tenis-raketi-27-grip-l11",
+      "name": "Babolat Evoke Team 102 270 Gr Yetişkin Tenis Raketi (27/ Grip L1)",
+      "brand": "Babolat",
+      "price": 5999,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-te--4364-.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-te--4364-.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
+      "id": "/babolat-evoke-team-102-270-gr-yetiskin-tenis-raketi-27-grip-l2-",
+      "name": "Babolat Evoke Team 102 270 Gr Yetişkin Tenis Raketi (27/ Grip L2 )",
+      "brand": "Babolat",
+      "price": 5999,
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-te-f3d-a5.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/yetiskin-tenis-raketi-babolat-evoke-te-f3d-a5.jpg",
+      "categories": [
+        "tenis-raket"
+      ]
+    },
+    {
       "id": "/babolat-aero-junior-26-cocuk-tenis-raketi-26grip-l0",
       "name": "Babolat Aero Junior 26 Çocuk Tenis Raketi ( 26",
       "brand": "Babolat",
       "price": 5999,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior-a499c4.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/cocuk-tenis-raketi-babolat-aero-junior-a499c4.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior-a499c4.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/cocuk-tenis-raketi-babolat-aero-junior-a499c4.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1836,7 +1880,7 @@
         "39",
         "40"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/asics-gel-resolution-x-erkek-siyah-yesil-tenis-ayakkabisi",
@@ -1851,7 +1895,7 @@
       "sizes": [
         "44"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/asics-gel-dedicate-8-erkek-yesil-tenis-ayakkabisi",
@@ -1866,7 +1910,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/asics-gel-dedicate-8-kadin-lacivert-tenis-ayakkabisi",
@@ -1881,7 +1925,7 @@
       "sizes": [
         "35.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-beyaz-volt-cocuk-tenis-ayakkabisi",
@@ -1897,7 +1941,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/nike-vapor-lite-3-hc-beyaz-kadin-tenis-ayakkabisi",
@@ -1915,7 +1959,7 @@
         "38.5",
         "40"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-siyah-lame-cocuk-tenis-ayakkabisi",
@@ -1931,7 +1975,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-19T06:33:18.600Z"
+      "sizesAt": "2026-12-19T08:33:05.629Z"
     }
   ]
 }
