@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:32:55.411Z",
+  "fetchedAt": "2026-12-26T04:33:01.018Z",
   "categories": [
     {
       "id": "padel-raket",
@@ -500,7 +500,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/asics-gel-dedicate-8-siyah-erkek-padel-ayakkabisi",
@@ -516,7 +516,7 @@
         "40",
         "40.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/nike-zoom-vapor-12-hypersmash-yesil-erkek-tenis-padel-ayakkabisi",
@@ -532,7 +532,7 @@
       "sizes": [
         "42.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/asics-gel-challenger-15-mavi-kadin-padel-ayakkabisi",
@@ -548,7 +548,7 @@
       "sizes": [
         "38"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-erkek-padel-ayakkabisi",
@@ -563,7 +563,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2508-sari-erkek-padel-ayakkabisi",
@@ -578,7 +578,7 @@
       "sizes": [
         "40.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2517-mavi-erkek-padel-ayakkabisi",
@@ -593,7 +593,7 @@
       "sizes": [
         "40"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2501-siyah-turuncu-erkek-padel-ayakkabisi",
@@ -608,7 +608,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2502-beyaz-yesil-erkek-padel-ayakkabisi",
@@ -624,7 +624,7 @@
         "40.5",
         "45"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/joma-slam-men-2512-beyaz-siyah-erkek-padel-ayakkabisi",
@@ -639,7 +639,7 @@
       "sizes": [
         "41"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/wilson-3lu-padel-topu",
@@ -1162,17 +1162,6 @@
       ]
     },
     {
-      "id": "/babolat-pure-aero-gen9-300-gr-yetiskin-performans-tenis-raketi-27grip-l2",
-      "name": "Babolat Pure Aero Gen9 300 gr Yetişkin Performans Tenis Raketi (27",
-      "brand": "Babolat",
-      "price": 18999,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--2fae-0.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-babolat-pure--2fae-0.jpg",
-      "categories": [
-        "tenis-raket"
-      ]
-    },
-    {
       "id": "/babolat-pure-aero-team-gen9-285-gr-yetiskin-performans-tenis-raketi-27grip-l2",
       "name": "Babolat Pure Aero Team Gen9 285 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Babolat",
@@ -1232,8 +1221,8 @@
       "name": "Head Speed Tour 2026 305 gr Yetişkin Performans Tenis Raketi (27",
       "brand": "Head",
       "price": 20500,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-head-speed-to-827-81.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1298,8 +1287,8 @@
       "name": "Wilson Defyer V1 300 gr Performans Yetişkin Raketi (27",
       "brand": "Wilson",
       "price": 19790,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/profesyonel-tenis-raketi-wilson-defyer-e-8444.jpg",
       "categories": [
         "tenis-raket"
       ]
@@ -1525,23 +1514,12 @@
       ]
     },
     {
-      "id": "/babolat-custom-damp-titresim-onleyici-siyah-sari-2li",
-      "name": "Babolat Custom Damp Titreşim Önleyici Siyah Sarı 2li",
-      "brand": "Babolat",
-      "price": 800,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/titresim-onleyici-babolat-custom-damp--a94332.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/titresim-onleyici-babolat-custom-damp--a94332.jpg",
-      "categories": [
-        "tenis-aksesuar"
-      ]
-    },
-    {
       "id": "/babolat-vibrakill-beyaz-tenis-raket-titresim-onleyici-tekli",
       "name": "Babolat Vibrakill Beyaz Tenis Raket Titreşim Önleyici Tekli",
       "brand": "Babolat",
       "price": 800,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-babolat-vibrakill-be-ef0c-4.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/titresim-onleyici-babolat-vibrakill-be-ef0c-4.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/titresim-onleyici-babolat-vibrakill-be-ef0c-4.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/titresim-onleyici-babolat-vibrakill-be-ef0c-4.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1760,8 +1738,8 @@
       "name": "Nike Club Cap Beyaz Tenis Şapkası",
       "brand": "Nike",
       "price": 1649,
-      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
-      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
+      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
+      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/sapka-nike-club-cap-beyaz-tenis-sapkas-eb-4b0.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1826,8 +1804,8 @@
       "name": "Asics Wrist Band Lacivert Tenis Bileklik",
       "brand": "Asics",
       "price": 699,
-      "image": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-lacivert-ten-5aecd0.jpg",
-      "thumb": "https://static.ticimax.cloud/cdn-cgi/image/width=360,quality=85/34293/uploads/urunresimleri/buyuk/bileklik-asics-wrist-band-lacivert-ten-5aecd0.jpg",
+      "image": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/buyuk/bileklik-asics-wrist-band-lacivert-ten-5aecd0.jpg",
+      "thumb": "https://static.ticimax.cloud/34293/Uploads/UrunResimleri/thumb/bileklik-asics-wrist-band-lacivert-ten-5aecd0.jpg",
       "categories": [
         "tenis-aksesuar"
       ]
@@ -1859,7 +1837,7 @@
         "39",
         "40"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/asics-gel-resolution-x-cocuk-lacivert-tenis-ayakkabisi",
@@ -1874,7 +1852,7 @@
       "sizes": [
         "33.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/asics-gel-dedicate-8-erkek-yesil-tenis-ayakkabisi",
@@ -1889,7 +1867,7 @@
       "sizes": [
         "46"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/asics-gel-dedicate-8-kadin-lacivert-tenis-ayakkabisi",
@@ -1904,7 +1882,7 @@
       "sizes": [
         "35.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-beyaz-volt-cocuk-tenis-ayakkabisi",
@@ -1920,7 +1898,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/nike-vapor-lite-3-hc-beyaz-kadin-tenis-ayakkabisi",
@@ -1938,7 +1916,7 @@
         "38.5",
         "40"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     },
     {
       "id": "/nike-court-jr-vapor-x-siyah-lame-cocuk-tenis-ayakkabisi",
@@ -1954,7 +1932,7 @@
         "35",
         "35.5"
       ],
-      "sizesAt": "2026-12-25T18:32:55.411Z"
+      "sizesAt": "2026-12-26T04:33:01.018Z"
     }
   ]
 }
